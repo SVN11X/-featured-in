@@ -17,5 +17,9 @@
     "robotics-club",
     "utem"
   ],
-  "assets": {}
+  "assets": {
+    "screenshots": [
+      "assets/2023/2023-11-utem-linkedin-battlebots/screenshot-1.jpg"
+    ]
+  }
 }

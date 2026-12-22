@@ -61,7 +61,11 @@
       "robotics-club",
       "utem"
     ],
-    "assets": {}
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-11-utem-linkedin-battlebots/screenshot-1.jpg"
+      ]
+    }
   },
   {
     "id": "2023-11-utem-club-beauchef-robotics-challenge",
@@ -131,6 +135,78 @@
     }
   },
   {
+    "id": "2023-06-utem-linkedin-beauchef-launch",
+    "subject": "owner",
+    "title": "¡El club de #RobóticaUTEM tuvo una excelente jornada!",
+    "publisher": "Universidad Tecnológica Metropolitana",
+    "platform": "linkedin",
+    "category": "community",
+    "date": "2023-06-14",
+    "url": "https://es.linkedin.com/posts/universidad-tecnol%C3%B3gica-metropolitana_rob%C3%B3ticautem-utem-robots-activity-7074881191505485824-9kvc",
+    "summary": "University post on LinkedIn about the same launch of the fourth Beauchef Robotics Challenge.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "beauchef-robotics-challenge",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-06-utem-linkedin-beauchef-launch/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2023-06-utem-instagram-beauchef-launch",
+    "subject": "owner",
+    "title": "¡@roboticautem tuvo una excelente jornada!",
+    "publisher": "UTEM",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2023-06-14",
+    "url": "https://www.instagram.com/p/CtfO5xGPYFn/",
+    "summary": "University post about the club showing its robots at the launch of the fourth Beauchef Robotics Challenge.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "beauchef-robotics-challenge",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-06-utem-instagram-beauchef-launch/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2023-06-utem-engineering-instagram-beauchef-launch",
+    "subject": "owner",
+    "title": "¡Hoy fue un día emocionante para @roboticautem!",
+    "publisher": "UTEM, Facultad de Ingeniería",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2023-06-14",
+    "url": "https://www.instagram.com/p/CtfGowaviqM/",
+    "summary": "Faculty post about the club showing its robots at the launch of the fourth Beauchef Robotics Challenge.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "beauchef-robotics-challenge",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-06-utem-engineering-instagram-beauchef-launch/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
     "id": "2023-05-utem-robot-battle-league",
     "subject": "owner",
     "title": "Destacada participación del Club de Robótica UTEM en segunda fecha de torneo especializado",
@@ -150,6 +226,31 @@
     ],
     "assets": {
       "pdf": "assets/2023/2023-05-utem-robot-battle-league/document.pdf"
+    }
+  },
+  {
+    "id": "2023-05-club-instagram-robot-battle-league",
+    "subject": "owner",
+    "title": "Video resumen de Liga de Batallas Roboticas",
+    "publisher": "Club de Robótica UTEM",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2023-05-09",
+    "url": "https://www.instagram.com/reel/CsCBjxOgYxm/",
+    "summary": "Video by the club about its first and third place in the Liga de Batallas Robóticas.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "battlebots",
+      "competition",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-05-club-instagram-robot-battle-league/screenshot-1.jpg"
+      ]
     }
   },
   {

@@ -14,7 +14,7 @@
       "maxLength": 80
     },
     "subject": {
-      "description": "Who it is about: the owner, when it names them, or only the UTEM Robotics Club.",
+      "description": "Who it is about: the owner, when it names or shows them, or only the UTEM Robotics Club.",
       "enum": ["owner", "club"]
     },
     "title": { "$ref": "#/$defs/line", "maxLength": 200 },

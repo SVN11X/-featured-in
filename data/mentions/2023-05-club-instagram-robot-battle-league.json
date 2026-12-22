@@ -1,0 +1,25 @@
+{
+  "id": "2023-05-club-instagram-robot-battle-league",
+  "subject": "owner",
+  "title": "Video resumen de Liga de Batallas Roboticas",
+  "publisher": "Club de Robótica UTEM",
+  "platform": "instagram",
+  "category": "community",
+  "date": "2023-05-09",
+  "url": "https://www.instagram.com/reel/CsCBjxOgYxm/",
+  "summary": "Video by the club about its first and third place in the Liga de Batallas Robóticas.",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "battlebots",
+    "competition",
+    "robotics",
+    "robotics-club",
+    "utem"
+  ],
+  "assets": {
+    "screenshots": [
+      "assets/2023/2023-05-club-instagram-robot-battle-league/screenshot-1.jpg"
+    ]
+  }
+}
