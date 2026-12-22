@@ -14,8 +14,8 @@ In a new terminal, run only the second line.
 
 ## Add a publication
 
-1. Save a screenshot or a PDF of the publication. Optionally, save the link in `https://web.archive.org/save` and copy the archived address.
-2. Run the command and answer the questions. Press Enter to accept the value in brackets.
+1. Save a screenshot or a PDF of the publication.
+2. Run the command and answer the questions. Press Enter to accept the value in brackets. It also asks the Wayback Machine for a copy, except for LinkedIn, Instagram and Facebook, which show it a login page.
 
    ```powershell
    python scripts/add_mention.py
@@ -43,7 +43,7 @@ python scripts/add_mention.py --from-issue 12
 
 Every Monday a workflow searches the UTEM sites and your Google Alerts, and opens an issue for each new page. For each issue, do one of these:
 
-- It is about you: run `python scripts/add_mention.py --from-issue NUMBER`, commit, push and close the issue.
+- It is about you: run `python scripts/add_mention.py --from-issue NUMBER`, commit and push. The command closes the issue.
 - It is not: close the issue. That page is never proposed again.
 
 The issues are public, like the repository. To search now, run the workflow by hand:
@@ -74,6 +74,14 @@ LinkedIn, Instagram and Facebook forbid robots, so the search uses Google Alerts
    ```
 
 GitHub pauses scheduled workflows after 60 days without changes in a public repository. It sends an email, and the Actions tab has a button to turn it on again.
+
+## Add the missing archived copies
+
+The Wayback Machine sometimes does not answer. This command tries again with every publication that has no copy:
+
+```powershell
+python scripts/archive_mentions.py
+```
 
 ## Edit or remove a publication
 

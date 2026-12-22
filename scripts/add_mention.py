@@ -14,6 +14,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 
+from archive_mentions import archive, with_copy
 from build_readme import build
 from mentions import ROOT, load_schema, make_validator, to_json, write_text
 from validate import validate
@@ -97,6 +98,15 @@ def read_issue(number: int) -> dict[str, str]:
     except subprocess.CalledProcessError as error:
         raise AddError(f"could not read issue {number}: {error.stderr.strip()}") from error
     return parse_issue(result.stdout)
+
+
+def close_issue(number: int) -> None:
+    """Close the issue of an added mention. The mention is already saved, so a failure only prints a reminder."""
+    try:
+        subprocess.run(["gh", "issue", "close", str(number)], cwd=ROOT, capture_output=True, check=True)
+        print(f"Closed issue {number}")
+    except (FileNotFoundError, subprocess.CalledProcessError):
+        print(f"Could not close issue {number}. Close it on GitHub.", file=sys.stderr)
 
 
 def clean_path(text: str) -> Path:
@@ -245,11 +255,24 @@ def main() -> int:
         description="Add a mention by answering questions. Press Enter to accept the value in brackets.",
         epilog="Exit codes: 0 added, 1 error or cancelled, 2 wrong arguments.",
     )
-    parser.add_argument("--from-issue", type=int, metavar="NUMBER", help="take the defaults from a 'New mention' issue")
+    parser.add_argument(
+        "--from-issue",
+        type=int,
+        metavar="NUMBER",
+        help="take the defaults from a 'New mention' issue, and close it at the end",
+    )
     args = parser.parse_args()
     try:
         record = ask_record(read_issue(args.from_issue) if args.from_issue else {})
-        path = save_mention(record, ask_files())
+        files = ask_files()
+        if "archive_url" not in record:
+            print("Looking for a copy in the Wayback Machine. It can take up to two minutes.")
+            copy = archive(record["url"], record["platform"])
+            if copy:
+                record = with_copy(record, copy)
+            else:
+                print("No copy for now. Try later with: python scripts/archive_mentions.py")
+        path = save_mention(record, files)
     except AddError as error:
         print(f"Error: {error}", file=sys.stderr)
         return 1
@@ -257,6 +280,8 @@ def main() -> int:
         print("\nCancelled. Nothing was saved.", file=sys.stderr)
         return 1
     print(f"Added {path.relative_to(ROOT).as_posix()} and rebuilt README.md")
+    if args.from_issue:
+        close_issue(args.from_issue)
     return 0
 
 

@@ -23,7 +23,7 @@ flowchart LR
 
 1. Every Monday, `scripts/find_mentions.py` searches the sources and opens an issue for each new page. The owner can also open one by hand.
 2. The owner closes the issue to discard it, or runs `scripts/add_mention.py` and answers the questions.
-3. It copies the backups, writes one record and validates all the data. If something fails, it removes what it created.
+3. It asks the Wayback Machine for a copy, copies the backups, writes one record and validates all the data. If something fails, it removes what it created.
 4. It rebuilds the generated files.
 5. In a pull request, the CI fails if a generated file does not match the data. On `main`, a workflow rebuilds and commits it.
 
@@ -31,6 +31,7 @@ flowchart LR
 
 - `data/mentions/`: one file per publication, the only place to edit.
 - `schemas/mention.schema.json`: the shape of a record.
+- `scripts/archive_mentions.py`: finds or requests the Wayback Machine copies.
 - `scripts/validate.py`: the schema, plus unique ids, matching names and assets that exist.
 - `scripts/build_readme.py`: writes the README, the compiled JSON and the list of links that the standard's link checker must skip.
 - `scripts/find_mentions.py`: the automatic search. `data/config.json` holds the names, sites and exclusions.
@@ -50,7 +51,7 @@ flowchart LR
 ## Not covered
 
 - It does not open LinkedIn, Instagram or Facebook. It only sees the posts that Google indexed, which are a small part (`docs/decisions/0003-search-without-scraping.md`).
-- It does not take screenshots or save pages in the Wayback Machine.
+- It does not take screenshots. It asks the Wayback Machine for a copy, but that site can refuse or be slow.
 - It does not resize or compress images.
 - It does not turn an issue into a record without the owner, because anyone can open an issue in a public repository.
 - If `main` only accepts pull requests, `update-readme.yml` cannot push. Pull requests must then arrive already rebuilt, which the CI enforces.
