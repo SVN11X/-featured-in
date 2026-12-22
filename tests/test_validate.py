@@ -26,7 +26,8 @@ def test_valid_record_has_no_errors_or_warnings(repo, add, make_record):
     [
         {"date": "2026-02-30"},
         {"date": "20-05-2026"},
-        {"platform": "facebook"},
+        {"platform": "myspace"},
+        {"subject": "someone"},
         {"category": "unknown"},
         {"url": "example.com/talk"},
         {"url": "javascript:alert(1)"},

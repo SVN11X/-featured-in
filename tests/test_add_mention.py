@@ -19,6 +19,7 @@ def test_suggested_id_has_no_accents_or_symbols():
         ("https://www.linkedin.com/posts/a", "linkedin"),
         ("https://youtu.be/a", "youtube"),
         ("https://x.com/a", "x"),
+        ("https://m.facebook.com/a", "facebook"),
         ("https://netflix.com/a", "web"),
     ],
 )
@@ -43,7 +44,7 @@ def test_issue_answers_are_read():
 def test_issue_form_matches_the_code_and_the_schema():
     for label in add_mention.ISSUE_LABELS:
         assert f"      label: {label}\n" in FORM
-    for name in ("platform", "category"):
+    for name in ("subject", "platform", "category"):
         assert f"options: [{', '.join(load_schema()['properties'][name]['enum'])}]" in FORM
 
 
@@ -60,7 +61,7 @@ def test_save_copies_backups_and_rebuilds(repo, tmp_path, make_record):
 
 def test_failed_save_leaves_nothing_behind(repo, make_record):
     with pytest.raises(AddError):
-        save_mention(make_record(platform="facebook"), {}, repo)
+        save_mention(make_record(platform="myspace"), {}, repo)
     assert list((repo / "data" / "mentions").iterdir()) == []
     assert not (repo / "assets" / "2026" / "2026-05-talk").exists()
 
@@ -75,12 +76,13 @@ def test_existing_mention_is_never_overwritten(repo, make_record):
 
 def test_invalid_answers_are_asked_again(monkeypatch):
     answers = iter(
-        ["nope", "https://youtu.be/a", "My talk", "A channel", "", "talk", "2026-02-30", "2026-02-03"]
+        ["nope", "https://youtu.be/a", "", "My talk", "A channel", "", "talk", "2026-02-30", "2026-02-03"]
         + ["", "Why.", "", "y", "AI, Talks", ""]
     )
     monkeypatch.setattr(builtins, "input", lambda question: next(answers))
     record = add_mention.ask_record({})
     assert record["id"] == "2026-02-my-talk"
+    assert record["subject"] == "owner"
     assert record["platform"] == "youtube"
     assert record["language"] == "es"
     assert record["featured"] is True

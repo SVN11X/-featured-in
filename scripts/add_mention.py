@@ -22,6 +22,8 @@ PLATFORM_HOSTS = {
     "linkedin.com": "linkedin",
     "lnkd.in": "linkedin",
     "instagram.com": "instagram",
+    "facebook.com": "facebook",
+    "fb.watch": "facebook",
     "youtube.com": "youtube",
     "youtu.be": "youtube",
     "x.com": "x",
@@ -33,6 +35,7 @@ IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
 # Labels of .github/ISSUE_TEMPLATE/new-mention.yml and the field each one fills.
 ISSUE_LABELS = {
     "Link": "url",
+    "Subject": "subject",
     "Title": "title",
     "Publisher": "publisher",
     "Platform": "platform",
@@ -141,6 +144,7 @@ def ask_record(answers: dict[str, str]) -> dict:
 
     record: dict = {"id": ""}
     url = field("url", "Link")
+    record["subject"] = field("subject", "Subject, the owner or only the club", "owner")
     record["title"] = field("title", "Title")
     record["publisher"] = field("publisher", "Publisher")
     record["platform"] = field("platform", "Platform", guess_platform(url))

@@ -21,16 +21,28 @@ def test_mentions_are_sorted_newest_first(repo, add, make_record):
     assert [record["id"] for record in compiled] == ["2026-05-new", "2025-03-middle", "2024-01-old"]
 
 
-def test_counters_highlights_and_years(repo, add, make_record):
+def test_counters_and_highlights(repo, add, make_record):
     add(make_record(title="Newest", featured=True, platform="linkedin"))
     add(make_record(id="2025-03-old", date="2025-03-04", title="Older"))
     readme = render_all(repo)["README.md"]
     assert "**2** appearances · **2** platforms" in readme
-    highlights = readme.split("## Highlights")[1].split("## All appearances")[0]
+    highlights = readme.split("## Highlights")[1].split("## About Sebastián Valderas")[0]
     assert "Newest" in highlights
     assert "Older" not in highlights
     assert "### 2026" in readme
-    assert "<summary><strong>2025</strong> (1)</summary>" in readme
+    assert "### 2025" in readme
+    assert "## About the UTEM Robotics Club" not in readme
+
+
+def test_club_is_apart_and_does_not_count_as_an_appearance(repo, add, make_record):
+    add(make_record(title="Mine"))
+    add(make_record(id="2026-06-club", date="2026-06-01", title="Club", subject="club", platform="press"))
+    readme = render_all(repo)["README.md"]
+    assert "**1** appearance · **1** platform · **1** about the club" in readme
+    owner, club = readme.split("## About the UTEM Robotics Club")
+    assert "Mine" in owner
+    assert "[Club]" not in owner
+    assert "[Club]" in club
 
 
 def test_links_to_original_and_backups(repo, add, make_record):
@@ -56,7 +68,7 @@ def test_empty_repository_renders(repo):
     assert files["data/mentions.json"] == "[]\n"
 
 
-@pytest.mark.parametrize(("language", "expected"), [("en", "## All appearances"), ("es", "## Todas las apariciones")])
+@pytest.mark.parametrize(("language", "expected"), [("en", "## About Sebastián"), ("es", "## Sobre Sebastián")])
 def test_language_comes_from_the_config(repo, add, make_record, language, expected):
     path = repo / "data" / "config.json"
     path.write_text(json.dumps({**json.loads(path.read_text(encoding="utf-8")), "language": language}))

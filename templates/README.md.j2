@@ -1,6 +1,7 @@
 {% set badges = {
   "linkedin": ("LinkedIn", "0A66C2"),
   "instagram": ("Instagram", "C13584"),
+  "facebook": ("Facebook", "1877F2"),
   "web": ("Web", "4B5563"),
   "youtube": ("YouTube", "CC0000"),
   "podcast": ("Podcast", "7C3AED"),
@@ -30,7 +31,9 @@
 {{ labels.intro.format(name="[" ~ config.name ~ "](https://github.com/" ~ config.github ~ ")") }}
 
 {% if mentions %}
-**{{ mentions | length }}** {{ labels.appearances[mentions | length != 1] }} · **{{ platforms | length }}** {{ labels.platforms[platforms | length != 1] }}
+{% set appearances = mentions | selectattr("subject", "equalto", "owner") | list | length %}
+{% set about_club = mentions | length - appearances %}
+**{{ appearances }}** {{ labels.appearances[appearances != 1] }} · **{{ platforms | length }}** {{ labels.platforms[platforms | length != 1] }}{{ " · **" ~ about_club ~ "** " ~ labels.about_club if about_club }}
 
 {% for platform, count in platforms %}
 {{ badge(platform, count) }}
@@ -57,27 +60,32 @@
 
 {% endfor %}
 {% endif %}
-{% if mentions %}
-## {{ labels.all }}
+{% if owner %}
+## {{ labels.owner.format(name=config.name) }}
 
-{% for year, group in years %}
-{% if loop.first %}
+{% for year, group in owner %}
 ### {{ year }}
 
 {% for m in group %}
 {{ entry(m) }}
 {% endfor %}
-{% else %}
+{% endfor %}
+{% endif %}
+{% if club %}
+## {{ labels.club }}
+
 <details>
-<summary><strong>{{ year }}</strong> ({{ group | length }})</summary>
+<summary>{{ labels.club_intro.format(name=config.name) }}</summary>
+
+{% for year, group in club %}
+### {{ year }}
 
 {% for m in group %}
 {{ entry(m) }}
 {% endfor %}
+{% endfor %}
 </details>
 
-{% endif %}
-{% endfor %}
 {% endif %}
 ## {{ labels.about }}
 

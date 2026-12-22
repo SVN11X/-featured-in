@@ -5,7 +5,7 @@
   "description": "One third-party publication that mentions, interviews or features the owner.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "title", "publisher", "platform", "category", "date", "url", "summary", "language", "featured", "tags", "assets"],
+  "required": ["id", "subject", "title", "publisher", "platform", "category", "date", "url", "summary", "language", "featured", "tags", "assets"],
   "properties": {
     "id": {
       "description": "Unique slug that starts with the year and month of the date, for example 2026-11-my-talk.",
@@ -13,9 +13,13 @@
       "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])(-[a-z0-9]+)+$",
       "maxLength": 80
     },
+    "subject": {
+      "description": "Who it is about: the owner, when it names them, or only the UTEM Robotics Club.",
+      "enum": ["owner", "club"]
+    },
     "title": { "$ref": "#/$defs/line", "maxLength": 200 },
     "publisher": { "$ref": "#/$defs/line", "maxLength": 120 },
-    "platform": { "enum": ["linkedin", "instagram", "web", "youtube", "podcast", "press", "x", "other"] },
+    "platform": { "enum": ["linkedin", "instagram", "facebook", "web", "youtube", "podcast", "press", "x", "other"] },
     "category": { "enum": ["mention", "interview", "article", "award", "talk", "feature", "community"] },
     "date": {
       "description": "Publication date, YYYY-MM-DD.",
