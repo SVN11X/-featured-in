@@ -1,7 +1,7 @@
 {
   "en": {
     "title": "Featured in",
-    "intro": "Publications by third parties that mention, interview or feature {name}. Each entry links to the original and, when there is one, to a backup.",
+    "intro": "Publications by third parties that mention, interview or feature {name} or the UTEM Robotics Club. Each entry links to the original and, when there is one, to a backup.",
     "appearances": ["appearance", "appearances"],
     "platforms": ["platform", "platforms"],
     "highlights": "Highlights",
@@ -28,7 +28,7 @@
   },
   "es": {
     "title": "Apariciones",
-    "intro": "Publicaciones de terceros que mencionan, entrevistan o destacan a {name}. Cada entrada enlaza al original y, cuando existe, a un respaldo.",
+    "intro": "Publicaciones de terceros que mencionan, entrevistan o destacan a {name} o al Club de Robótica UTEM. Cada entrada enlaza al original y, cuando existe, a un respaldo.",
     "appearances": ["aparición", "apariciones"],
     "platforms": ["plataforma", "plataformas"],
     "highlights": "Destacados",

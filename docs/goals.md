@@ -4,7 +4,7 @@
 
 ## Vision
 
-Archive, back up and show the third-party publications where Sebastián Valderas is mentioned, interviewed or featured.
+Archive, back up and show the third-party publications where Sebastián Valderas is mentioned, interviewed or featured. It also includes publications about the results of the UTEM Robotics Club, even when they do not name the owner.
 
 ## Users
 
@@ -18,6 +18,7 @@ Archive, back up and show the third-party publications where Sebastián Valderas
 - Resist dead links: every record supports a local backup and an archived copy.
 - Reusable: the data is a clean JSON file validated by a schema.
 - Low maintenance.
+- New publications, including those on social networks, are searched for automatically.
 
 ## Non-goals
 
