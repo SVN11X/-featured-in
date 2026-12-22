@@ -3,10 +3,10 @@
 
 Publications by third parties that mention, interview or feature [Sebastián Valderas](https://github.com/SVN11X), and a separate list about the UTEM Robotics Club. Each entry links to the original and, when there is one, to a backup.
 
-**8** appearances · **3** platforms · **4** about the club
+**11** appearances · **3** platforms · **5** about the club
 
+![Instagram 6](https://img.shields.io/badge/Instagram-6-C13584)
 ![Web 4](https://img.shields.io/badge/Web-4-4B5563)
-![Instagram 3](https://img.shields.io/badge/Instagram-3-C13584)
 ![LinkedIn 1](https://img.shields.io/badge/LinkedIn-1-0A66C2)
 
 ## Highlights
@@ -28,6 +28,14 @@ Interview as president of the UTEM Robotics Club about its history, its competit
 Third place in the BattleBots category of the Liga de Batallas Robóticas with the robot BurnBot, with several quotes.
 
 [Original](<https://noticias.utem.cl/2023/05/11/destacada-participacion-del-club-de-robotica-utem-en-segunda-fecha-de-torneo-especializado/>) · [PDF](assets/2023/2023-05-utem-robot-battle-league/document.pdf)
+
+### [Premio Concurso Emprende UTEM 2022, Linea Clubes de Innovacion](<https://www.instagram.com/p/CmcZz_nvyC9/>)
+
+![Instagram](https://img.shields.io/badge/Instagram-C13584) Club de Robótica UTEM · Award · 2022-12-21
+
+Award in the innovation clubs line of the Emprende UTEM 2022 contest. The photo shows the filament recycling project, presented by Nicolás Alvarado and Sebastián Valderas.
+
+[Original](<https://www.instagram.com/p/CmcZz_nvyC9/>) · [Screenshot](assets/2022/2022-12-club-instagram-emprende-utem-award/screenshot-1.jpg)
 
 ## About Sebastián Valderas
 
@@ -63,12 +71,27 @@ Third place in the BattleBots category of the Liga de Batallas Robóticas with t
   Third place in the BattleBots category of the Liga de Batallas Robóticas with the robot BurnBot, with several quotes.<br>
   [Original](<https://noticias.utem.cl/2023/05/11/destacada-participacion-del-club-de-robotica-utem-en-segunda-fecha-de-torneo-especializado/>) · [PDF](assets/2023/2023-05-utem-robot-battle-league/document.pdf)
 
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[Resumen de nuestra experiencia en la competencia organizada por @distrito\_robot](<https://www.instagram.com/reel/CsHC4wSgfKC/>)**<br>
+  Club de Robótica UTEM · Community · 2023-05-11<br>
+  Video by the club about its experience in the competition organized by Distrito Robot.<br>
+  [Original](<https://www.instagram.com/reel/CsHC4wSgfKC/>) · [Screenshot](assets/2023/2023-05-club-instagram-distrito-robot-video/screenshot-1.jpg)
+
 - ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[Video resumen de Liga de Batallas Roboticas](<https://www.instagram.com/reel/CsCBjxOgYxm/>)**<br>
   Club de Robótica UTEM · Community · 2023-05-09<br>
   Video by the club about its first and third place in the Liga de Batallas Robóticas.<br>
   [Original](<https://www.instagram.com/reel/CsCBjxOgYxm/>) · [Screenshot](assets/2023/2023-05-club-instagram-robot-battle-league/screenshot-1.jpg)
 
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[Preparando la #arduinoday @fablabudechile](<https://www.instagram.com/p/CqLMST6sxbc/>)**<br>
+  Club de Robótica UTEM · Community · 2023-03-24<br>
+  Post by the club about its preparation for Arduino Day at FabLab U. de Chile.<br>
+  [Original](<https://www.instagram.com/p/CqLMST6sxbc/>) · [Screenshot](assets/2023/2023-03-club-instagram-arduino-day/screenshot-1.jpg)
+
 ### 2022
+
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[Premio Concurso Emprende UTEM 2022, Linea Clubes de Innovacion](<https://www.instagram.com/p/CmcZz_nvyC9/>)**<br>
+  Club de Robótica UTEM · Award · 2022-12-21<br>
+  Award in the innovation clubs line of the Emprende UTEM 2022 contest. The photo shows the filament recycling project, presented by Nicolás Alvarado and Sebastián Valderas.<br>
+  [Original](<https://www.instagram.com/p/CmcZz_nvyC9/>) · [Screenshot](assets/2022/2022-12-club-instagram-emprende-utem-award/screenshot-1.jpg)
 
 - ![Web](https://img.shields.io/badge/Web-4B5563) **[Club de Robótica UTEM: Estudiantes cosechan grandes resultados en competencia tecnológica](<https://noticias.utem.cl/2022/11/18/club-de-robotica-utem-cosecha-grandes-resultados-en-festival-de-robotica/>)**<br>
   Noticias UTEM · Mention · 2022-11-18<br>
@@ -103,6 +126,13 @@ Third place in the BattleBots category of the Liga de Batallas Robóticas with t
   Noticias UTEM · Community · 2023-11-23<br>
   First and third place in BattleBots, and second in the open category.<br>
   [Original](<https://noticias.utem.cl/2023/11/23/club-de-robotica-utem-se-luce-en-el-beauchef-robotics-challenge/>) · [PDF](assets/2023/2023-11-utem-club-beauchef-robotics-challenge/document.pdf)
+
+### 2022
+
+- ![Web](https://img.shields.io/badge/Web-4B5563) **[Segunda versión de Premios Emprende UTEM destaca los mejores proyectos estudiantiles](<https://noticias.utem.cl/2022/12/16/segunda-version-de-premios-emprende-utem-destaca-los-mejores-proyectos-estudiantiles/>)**<br>
+  Noticias UTEM · Award · 2022-12-16<br>
+  Lists the UTEM Robotics Club among the winners of the innovation clubs line, with a prize of 700,000 Chilean pesos.<br>
+  [Original](<https://noticias.utem.cl/2022/12/16/segunda-version-de-premios-emprende-utem-destaca-los-mejores-proyectos-estudiantiles/>) · [Web archive](<https://web.archive.org/web/20250914061624/https://noticias.utem.cl/2022/12/16/segunda-version-de-premios-emprende-utem-destaca-los-mejores-proyectos-estudiantiles/>) · [PDF](assets/2022/2022-12-utem-emprende-awards/document.pdf)
 
 </details>
 

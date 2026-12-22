@@ -229,6 +229,31 @@
     }
   },
   {
+    "id": "2023-05-club-instagram-distrito-robot-video",
+    "subject": "owner",
+    "title": "Resumen de nuestra experiencia en la competencia organizada por @distrito_robot",
+    "publisher": "Club de Robótica UTEM",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2023-05-11",
+    "url": "https://www.instagram.com/reel/CsHC4wSgfKC/",
+    "summary": "Video by the club about its experience in the competition organized by Distrito Robot.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "battlebots",
+      "competition",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-05-club-instagram-distrito-robot-video/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
     "id": "2023-05-club-instagram-robot-battle-league",
     "subject": "owner",
     "title": "Video resumen de Liga de Batallas Roboticas",
@@ -251,6 +276,79 @@
       "screenshots": [
         "assets/2023/2023-05-club-instagram-robot-battle-league/screenshot-1.jpg"
       ]
+    }
+  },
+  {
+    "id": "2023-03-club-instagram-arduino-day",
+    "subject": "owner",
+    "title": "Preparando la #arduinoday @fablabudechile",
+    "publisher": "Club de Robótica UTEM",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2023-03-24",
+    "url": "https://www.instagram.com/p/CqLMST6sxbc/",
+    "summary": "Post by the club about its preparation for Arduino Day at FabLab U. de Chile.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "arduino",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-03-club-instagram-arduino-day/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2022-12-club-instagram-emprende-utem-award",
+    "subject": "owner",
+    "title": "Premio Concurso Emprende UTEM 2022, Linea Clubes de Innovacion",
+    "publisher": "Club de Robótica UTEM",
+    "platform": "instagram",
+    "category": "award",
+    "date": "2022-12-21",
+    "url": "https://www.instagram.com/p/CmcZz_nvyC9/",
+    "summary": "Award in the innovation clubs line of the Emprende UTEM 2022 contest. The photo shows the filament recycling project, presented by Nicolás Alvarado and Sebastián Valderas.",
+    "language": "es",
+    "featured": true,
+    "tags": [
+      "3d-printing",
+      "award",
+      "entrepreneurship",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2022/2022-12-club-instagram-emprende-utem-award/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2022-12-utem-emprende-awards",
+    "subject": "club",
+    "title": "Segunda versión de Premios Emprende UTEM destaca los mejores proyectos estudiantiles",
+    "publisher": "Noticias UTEM",
+    "platform": "web",
+    "category": "award",
+    "date": "2022-12-16",
+    "url": "https://noticias.utem.cl/2022/12/16/segunda-version-de-premios-emprende-utem-destaca-los-mejores-proyectos-estudiantiles/",
+    "archive_url": "https://web.archive.org/web/20250914061624/https://noticias.utem.cl/2022/12/16/segunda-version-de-premios-emprende-utem-destaca-los-mejores-proyectos-estudiantiles/",
+    "summary": "Lists the UTEM Robotics Club among the winners of the innovation clubs line, with a prize of 700,000 Chilean pesos.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "3d-printing",
+      "award",
+      "entrepreneurship",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "pdf": "assets/2022/2022-12-utem-emprende-awards/document.pdf"
     }
   },
   {
