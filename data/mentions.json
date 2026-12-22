@@ -43,6 +43,27 @@
     }
   },
   {
+    "id": "2023-11-utem-linkedin-battlebots",
+    "subject": "club",
+    "title": "¡Emocionantes batallas vividas por el Club de #RoboticaUTEM!",
+    "publisher": "Universidad Tecnológica Metropolitana",
+    "platform": "linkedin",
+    "category": "community",
+    "date": "2023-11-24",
+    "url": "https://es.linkedin.com/posts/universidad-tecnol%C3%B3gica-metropolitana_roboticautem-robots-battlebots-activity-7133917005249699840-vqfg",
+    "summary": "University post about the club's first and third place in BattleBots, and second in the open category.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "battlebots",
+      "competition",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {}
+  },
+  {
     "id": "2023-11-utem-club-beauchef-robotics-challenge",
     "subject": "club",
     "title": "Club de Robótica UTEM se luce en el Beauchef Robotics Challenge",
@@ -120,7 +141,7 @@
     "url": "https://noticias.utem.cl/2023/05/11/destacada-participacion-del-club-de-robotica-utem-en-segunda-fecha-de-torneo-especializado/",
     "summary": "Third place in the BattleBots category of the Liga de Batallas Robóticas with the robot BurnBot, with several quotes.",
     "language": "es",
-    "featured": false,
+    "featured": true,
     "tags": [
       "battlebots",
       "competition",

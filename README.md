@@ -3,7 +3,7 @@
 
 Publications by third parties that mention, interview or feature [Sebastián Valderas](https://github.com/SVN11X), and a separate list about the UTEM Robotics Club. Each entry links to the original and, when there is one, to a backup.
 
-**4** appearances · **1** platform · **3** about the club
+**4** appearances · **1** platform · **4** about the club
 
 ![Web 4](https://img.shields.io/badge/Web-4-4B5563)
 
@@ -18,6 +18,14 @@ Publications by third parties that mention, interview or feature [Sebastián Val
 Interview as president of the UTEM Robotics Club about its history, its competitions and the skills gained there.
 
 [Original](<https://fing.utem.cl/2023/08/17/sebastian-valderas-neculqueo-presidente-del-club-de-robotica-utem-existe-un-alto-interes-de-parte-de-la-comunidad-universitaria-por-lo-que-hacemos-en-el-cru/>) · [PDF](assets/2023/2023-08-utem-robotics-club-president/document.pdf)
+
+### [Destacada participación del Club de Robótica UTEM en segunda fecha de torneo especializado](<https://noticias.utem.cl/2023/05/11/destacada-participacion-del-club-de-robotica-utem-en-segunda-fecha-de-torneo-especializado/>)
+
+![Web](https://img.shields.io/badge/Web-4B5563) Noticias UTEM · Article · 2023-05-11
+
+Third place in the BattleBots category of the Liga de Batallas Robóticas with the robot BurnBot, with several quotes.
+
+[Original](<https://noticias.utem.cl/2023/05/11/destacada-participacion-del-club-de-robotica-utem-en-segunda-fecha-de-torneo-especializado/>) · [PDF](assets/2023/2023-05-utem-robot-battle-league/document.pdf)
 
 ## About Sebastián Valderas
 
@@ -63,6 +71,11 @@ Interview as president of the UTEM Robotics Club about its history, its competit
   Universidad de Chile, Facultad de Ciencias Físicas y Matemáticas · Community · 2023-11-27<br>
   UTEM teams took first and third place in the university category.<br>
   [Original](<https://ingenieria.uchile.cl/noticias/211696/festival-de-robotica-estudiantil-reune-a-exponentes-universitarios>) · [PDF](assets/2023/2023-11-uchile-student-robotics-festival/document.pdf)
+
+- ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2) **[¡Emocionantes batallas vividas por el Club de #RoboticaUTEM!](<https://es.linkedin.com/posts/universidad-tecnol%C3%B3gica-metropolitana_roboticautem-robots-battlebots-activity-7133917005249699840-vqfg>)**<br>
+  Universidad Tecnológica Metropolitana · Community · 2023-11-24<br>
+  University post about the club's first and third place in BattleBots, and second in the open category.<br>
+  [Original](<https://es.linkedin.com/posts/universidad-tecnol%C3%B3gica-metropolitana_roboticautem-robots-battlebots-activity-7133917005249699840-vqfg>)
 
 - ![Web](https://img.shields.io/badge/Web-4B5563) **[Club de Robótica UTEM se luce en el Beauchef Robotics Challenge](<https://noticias.utem.cl/2023/11/23/club-de-robotica-utem-se-luce-en-el-beauchef-robotics-challenge/>)**<br>
   Noticias UTEM · Community · 2023-11-23<br>
