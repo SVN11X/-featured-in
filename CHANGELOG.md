@@ -10,4 +10,4 @@ All notable changes to this project are documented here. The format follows [Kee
 - Commands to add, validate and render mentions.
 - Generated README with highlights and a list by year, in English or Spanish.
 - CI, automatic README updates on `main` and an issue form for new mentions.
-- Two example mentions, marked as examples.
+- Four UTEM publications from 2022 and 2023.
