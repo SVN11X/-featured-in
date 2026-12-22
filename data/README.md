@@ -13,6 +13,6 @@ To read the data from another project:
 https://raw.githubusercontent.com/SVN11X/featured-in/main/data/mentions.json
 ```
 
-Use `subject` to choose: `owner` names the owner, and `club` is only about the UTEM Robotics Club. A CV should read only `owner`.
+Use `subject` to choose: `owner` names or shows the owner, and `club` is only about the UTEM Robotics Club. A CV should read only `owner`.
 
 The paths under `assets` in each record are relative to the repository root.

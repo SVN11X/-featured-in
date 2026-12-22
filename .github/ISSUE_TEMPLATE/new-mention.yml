@@ -18,7 +18,7 @@ body:
     id: subject
     attributes:
       label: Subject
-      description: Choose club when it does not name the owner.
+      description: Choose club when it does not name or show the owner.
       options: [owner, club]
   - type: input
     id: title
