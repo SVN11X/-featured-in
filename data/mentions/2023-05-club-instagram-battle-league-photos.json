@@ -1,0 +1,25 @@
+{
+  "id": "2023-05-club-instagram-battle-league-photos",
+  "subject": "owner",
+  "title": "Fotografías de nuestra participación en la reciente Liga de Batallas Robóticas",
+  "publisher": "Club de Robótica UTEM",
+  "platform": "instagram",
+  "category": "community",
+  "date": "2023-05-07",
+  "url": "https://www.instagram.com/p/Cr9HBTCugcB/",
+  "summary": "Photos by the club of its participation in the Liga de Batallas Robóticas.",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "battlebots",
+    "competition",
+    "robotics",
+    "robotics-club",
+    "utem"
+  ],
+  "assets": {
+    "screenshots": [
+      "assets/2023/2023-05-club-instagram-battle-league-photos/screenshot-1.jpg"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2022-11-brc-instagram-competition",
+  "subject": "owner",
+  "title": "¡Ha sido un día espectacular! Velocistas y Battlebots en la competencia BRC 2022",
+  "publisher": "Beauchef Robotics Challenge",
+  "platform": "instagram",
+  "category": "community",
+  "date": "2022-11-10",
+  "url": "https://www.instagram.com/reel/CkzPuHVj-hI/",
+  "summary": "Video by the organizers of the first day of the Beauchef Robotics Challenge 2022, with the club in it.",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "battlebots",
+    "beauchef-robotics-challenge",
+    "competition",
+    "robotics",
+    "robotics-club"
+  ],
+  "assets": {
+    "screenshots": [
+      "assets/2022/2022-11-brc-instagram-competition/screenshot-1.jpg"
+    ]
+  }
+}
