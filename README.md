@@ -3,7 +3,7 @@
 
 Publications by third parties that mention, interview or feature [Sebastián Valderas](https://github.com/SVN11X), and a separate list about the UTEM Robotics Club. Each entry links to the original and, when there is one, to a backup.
 
-**8** appearances · **3** platforms · **4** about the club
+**8** appearances · **3** platforms · **6** about the club
 
 ![Web 4](https://img.shields.io/badge/Web-4-4B5563)
 ![Instagram 3](https://img.shields.io/badge/Instagram-3-C13584)
@@ -103,6 +103,16 @@ Third place in the BattleBots category of the Liga de Batallas Robóticas with t
   Noticias UTEM · Community · 2023-11-23<br>
   First and third place in BattleBots, and second in the open category.<br>
   [Original](<https://noticias.utem.cl/2023/11/23/club-de-robotica-utem-se-luce-en-el-beauchef-robotics-challenge/>) · [PDF](assets/2023/2023-11-utem-club-beauchef-robotics-challenge/document.pdf)
+
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[Resumen de nuestra experiencia en la competencia organizada por @distrito\_robot](<https://www.instagram.com/reel/CsHC4wSgfKC/>)**<br>
+  Club de Robótica UTEM · Community · 2023-05-11<br>
+  Video by the club about its experience in the competition organized by Distrito Robot.<br>
+  [Original](<https://www.instagram.com/reel/CsHC4wSgfKC/>) · [Screenshot](assets/2023/2023-05-club-instagram-distrito-robot-video/screenshot-1.jpg)
+
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[Preparando la #arduinoday @fablabudechile](<https://www.instagram.com/p/CqLMST6sxbc/>)**<br>
+  Club de Robótica UTEM · Community · 2023-03-24<br>
+  Post by the club about its preparation for Arduino Day at FabLab U. de Chile.<br>
+  [Original](<https://www.instagram.com/p/CqLMST6sxbc/>) · [Screenshot](assets/2023/2023-03-club-instagram-arduino-day/screenshot-1.jpg)
 
 </details>
 

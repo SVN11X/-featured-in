@@ -229,6 +229,31 @@
     }
   },
   {
+    "id": "2023-05-club-instagram-distrito-robot-video",
+    "subject": "club",
+    "title": "Resumen de nuestra experiencia en la competencia organizada por @distrito_robot",
+    "publisher": "Club de Robótica UTEM",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2023-05-11",
+    "url": "https://www.instagram.com/reel/CsHC4wSgfKC/",
+    "summary": "Video by the club about its experience in the competition organized by Distrito Robot.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "battlebots",
+      "competition",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-05-club-instagram-distrito-robot-video/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
     "id": "2023-05-club-instagram-robot-battle-league",
     "subject": "owner",
     "title": "Video resumen de Liga de Batallas Roboticas",
@@ -250,6 +275,30 @@
     "assets": {
       "screenshots": [
         "assets/2023/2023-05-club-instagram-robot-battle-league/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2023-03-club-instagram-arduino-day",
+    "subject": "club",
+    "title": "Preparando la #arduinoday @fablabudechile",
+    "publisher": "Club de Robótica UTEM",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2023-03-24",
+    "url": "https://www.instagram.com/p/CqLMST6sxbc/",
+    "summary": "Post by the club about its preparation for Arduino Day at FabLab U. de Chile.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "arduino",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-03-club-instagram-arduino-day/screenshot-1.jpg"
       ]
     }
   },

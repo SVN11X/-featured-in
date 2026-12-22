@@ -1,0 +1,25 @@
+{
+  "id": "2023-05-club-instagram-distrito-robot-video",
+  "subject": "club",
+  "title": "Resumen de nuestra experiencia en la competencia organizada por @distrito_robot",
+  "publisher": "Club de Robótica UTEM",
+  "platform": "instagram",
+  "category": "community",
+  "date": "2023-05-11",
+  "url": "https://www.instagram.com/reel/CsHC4wSgfKC/",
+  "summary": "Video by the club about its experience in the competition organized by Distrito Robot.",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "battlebots",
+    "competition",
+    "robotics",
+    "robotics-club",
+    "utem"
+  ],
+  "assets": {
+    "screenshots": [
+      "assets/2023/2023-05-club-instagram-distrito-robot-video/screenshot-1.jpg"
+    ]
+  }
+}
