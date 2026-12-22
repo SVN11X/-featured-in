@@ -1,0 +1,24 @@
+{
+  "id": "2023-03-utem-engineering-instagram-arduino-day",
+  "subject": "club",
+  "title": "¡El #Arduino Day estuvo increíble!",
+  "publisher": "UTEM, Facultad de Ingeniería",
+  "platform": "instagram",
+  "category": "community",
+  "date": "2023-03-27",
+  "url": "https://www.instagram.com/p/CqTYkv4vXBp/",
+  "summary": "Faculty post about the club at Arduino Day 2023, organized by FabLab U. de Chile.",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "arduino",
+    "robotics",
+    "robotics-club",
+    "utem"
+  ],
+  "assets": {
+    "screenshots": [
+      "assets/2023/2023-03-utem-engineering-instagram-arduino-day/screenshot-1.jpg"
+    ]
+  }
+}

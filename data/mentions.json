@@ -91,6 +91,31 @@
     }
   },
   {
+    "id": "2023-08-utem-engineering-instagram-battle-league",
+    "subject": "owner",
+    "title": "¡Tercera fecha épica de la Liga de Batallas de Robots!",
+    "publisher": "UTEM, Facultad de Ingeniería",
+    "platform": "instagram",
+    "category": "mention",
+    "date": "2023-08-21",
+    "url": "https://www.instagram.com/p/CwOMnX7P_oP/",
+    "summary": "Names Sebastián Valderas among the participants of the club in the third date of the league.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "battlebots",
+      "competition",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-08-utem-engineering-instagram-battle-league/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
     "id": "2023-08-utem-robotics-club-president",
     "subject": "owner",
     "title": "Sebastián Valderas Neculqueo, presidente del Club de Robótica UTEM: “Existe un alto interés de parte de la comunidad universitaria por lo que hacemos en el CRU”",
@@ -110,6 +135,78 @@
     "assets": {
       "thumbnail": "assets/2023/2023-08-utem-robotics-club-president/thumbnail.jpg",
       "pdf": "assets/2023/2023-08-utem-robotics-club-president/document.pdf"
+    }
+  },
+  {
+    "id": "2023-08-innova-utem-instagram-impulso-club",
+    "subject": "club",
+    "title": "¡El Club de Robótica UTEM ha concluido con éxito su participación en el programa #ImpulsoUTEM!",
+    "publisher": "Innova UTEM",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2023-08-10",
+    "url": "https://www.instagram.com/p/CvxmWM-rCIq/",
+    "summary": "The club finished the ImpulsoUTEM program with its project to recycle failed 3D prints into filament.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "3d-printing",
+      "entrepreneurship",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-08-innova-utem-instagram-impulso-club/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2023-07-innova-utem-instagram-impulso-2023",
+    "subject": "club",
+    "title": "¡Felicitaciones emprendedores de la Generación ImpulsoUTEM 2023!",
+    "publisher": "Innova UTEM",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2023-07-25",
+    "url": "https://www.instagram.com/p/CvIPbA-L11Y/",
+    "summary": "Closing of the ImpulsoUTEM 2022-2023 program for student projects, in which the club took part.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "entrepreneurship",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-07-innova-utem-instagram-impulso-2023/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2023-07-distrito-robot-instagram-second-date",
+    "subject": "club",
+    "title": "Resumen de la segunda fecha realizada en mirax",
+    "publisher": "Distrito Robot",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2023-07-25",
+    "url": "https://www.instagram.com/p/CvINPF5LMdY/",
+    "summary": "Summary by the organizer of the second date of the robot battle league, where the club took first and third place.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "battlebots",
+      "competition",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-07-distrito-robot-instagram-second-date/screenshot-1.jpg"
+      ]
     }
   },
   {
@@ -207,6 +304,30 @@
     }
   },
   {
+    "id": "2023-06-brc-instagram-launch",
+    "subject": "club",
+    "title": "Lanzamiento BRC 2023",
+    "publisher": "Beauchef Robotics Challenge",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2023-06-14",
+    "url": "https://www.instagram.com/reel/CtfP0elJtSF/",
+    "summary": "Video by the organizers of the launch of the Beauchef Robotics Challenge 2023, where the club showed its robots.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "beauchef-robotics-challenge",
+      "competition",
+      "robotics",
+      "robotics-club"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-06-brc-instagram-launch/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
     "id": "2023-05-utem-robot-battle-league",
     "subject": "owner",
     "title": "Destacada participación del Club de Robótica UTEM en segunda fecha de torneo especializado",
@@ -254,6 +375,56 @@
     }
   },
   {
+    "id": "2023-05-utem-instagram-burnbot-third-place",
+    "subject": "owner",
+    "title": "¡El Club de @roboticautem sigue sorprendiéndonos!",
+    "publisher": "UTEM",
+    "platform": "instagram",
+    "category": "mention",
+    "date": "2023-05-10",
+    "url": "https://www.instagram.com/p/CsE6kZvuxbD/",
+    "summary": "University post that names Sebastián Valderas for the third place in the Liga de Batallas Robóticas with the robot BurnBot.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "battlebots",
+      "competition",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-05-utem-instagram-burnbot-third-place/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2023-05-utem-engineering-instagram-burnbot-third-place",
+    "subject": "owner",
+    "title": "¡El Club de @roboticautem destacó en la segunda fecha de la Liga de Batallas Robóticas!",
+    "publisher": "UTEM, Facultad de Ingeniería",
+    "platform": "instagram",
+    "category": "mention",
+    "date": "2023-05-10",
+    "url": "https://www.instagram.com/p/CsEo7LVulzB/",
+    "summary": "Faculty post that names Sebastián Valderas for the third place in BattleBots with the robot BurnBot.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "battlebots",
+      "competition",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-05-utem-engineering-instagram-burnbot-third-place/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
     "id": "2023-05-club-instagram-robot-battle-league",
     "subject": "owner",
     "title": "Video resumen de Liga de Batallas Roboticas",
@@ -275,6 +446,55 @@
     "assets": {
       "screenshots": [
         "assets/2023/2023-05-club-instagram-robot-battle-league/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2023-05-club-instagram-battle-league-photos",
+    "subject": "club",
+    "title": "Fotografías de nuestra participación en la reciente Liga de Batallas Robóticas",
+    "publisher": "Club de Robótica UTEM",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2023-05-07",
+    "url": "https://www.instagram.com/p/Cr9HBTCugcB/",
+    "summary": "Photos by the club of its participation in the Liga de Batallas Robóticas.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "battlebots",
+      "competition",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-05-club-instagram-battle-league-photos/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2023-03-utem-engineering-instagram-arduino-day",
+    "subject": "club",
+    "title": "¡El #Arduino Day estuvo increíble!",
+    "publisher": "UTEM, Facultad de Ingeniería",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2023-03-27",
+    "url": "https://www.instagram.com/p/CqTYkv4vXBp/",
+    "summary": "Faculty post about the club at Arduino Day 2023, organized by FabLab U. de Chile.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "arduino",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2023/2023-03-utem-engineering-instagram-arduino-day/screenshot-1.jpg"
       ]
     }
   },
@@ -328,6 +548,30 @@
     }
   },
   {
+    "id": "2022-12-utem-instagram-robo-one",
+    "subject": "club",
+    "title": "¡La #UTEM vive la tecnología!",
+    "publisher": "UTEM",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2022-12-17",
+    "url": "https://www.instagram.com/p/CmSI41suUZV/",
+    "summary": "A UTEM team took part in the fourth ROBO-ONE Latin America, a competition of biped robots in the Mercado Central of Santiago.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "competition",
+      "robo-one",
+      "robotics",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2022/2022-12-utem-instagram-robo-one/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
     "id": "2022-12-utem-emprende-awards",
     "subject": "club",
     "title": "Segunda versión de Premios Emprende UTEM destaca los mejores proyectos estudiantiles",
@@ -372,6 +616,55 @@
     ],
     "assets": {
       "pdf": "assets/2022/2022-11-utem-all-chile-robot-contest/document.pdf"
+    }
+  },
+  {
+    "id": "2022-11-utem-instagram-all-chile-robot-contest",
+    "subject": "club",
+    "title": "#OrgulloUTEM: felicitamos al Club de Robótica UTEM por la obtención del 3° lugar en el All Chile Robot Contest",
+    "publisher": "UTEM",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2022-11-15",
+    "url": "https://www.instagram.com/p/Ck_sNQHOPSj/",
+    "summary": "Third place of the club in the robotracer category with the robot Cristiancito.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "competition",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2022/2022-11-utem-instagram-all-chile-robot-contest/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2022-11-brc-instagram-competition",
+    "subject": "club",
+    "title": "¡Ha sido un día espectacular! Velocistas y Battlebots en la competencia BRC 2022",
+    "publisher": "Beauchef Robotics Challenge",
+    "platform": "instagram",
+    "category": "community",
+    "date": "2022-11-10",
+    "url": "https://www.instagram.com/reel/CkzPuHVj-hI/",
+    "summary": "Video by the organizers of the first day of the Beauchef Robotics Challenge 2022, with the club in it.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "battlebots",
+      "beauchef-robotics-challenge",
+      "competition",
+      "robotics",
+      "robotics-club"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2022/2022-11-brc-instagram-competition/screenshot-1.jpg"
+      ]
     }
   }
 ]

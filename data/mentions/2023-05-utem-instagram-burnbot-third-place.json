@@ -1,0 +1,25 @@
+{
+  "id": "2023-05-utem-instagram-burnbot-third-place",
+  "subject": "owner",
+  "title": "¡El Club de @roboticautem sigue sorprendiéndonos!",
+  "publisher": "UTEM",
+  "platform": "instagram",
+  "category": "mention",
+  "date": "2023-05-10",
+  "url": "https://www.instagram.com/p/CsE6kZvuxbD/",
+  "summary": "University post that names Sebastián Valderas for the third place in the Liga de Batallas Robóticas with the robot BurnBot.",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "battlebots",
+    "competition",
+    "robotics",
+    "robotics-club",
+    "utem"
+  ],
+  "assets": {
+    "screenshots": [
+      "assets/2023/2023-05-utem-instagram-burnbot-third-place/screenshot-1.jpg"
+    ]
+  }
+}

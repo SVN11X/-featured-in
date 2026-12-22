@@ -1,0 +1,24 @@
+{
+  "id": "2023-06-brc-instagram-launch",
+  "subject": "club",
+  "title": "Lanzamiento BRC 2023",
+  "publisher": "Beauchef Robotics Challenge",
+  "platform": "instagram",
+  "category": "community",
+  "date": "2023-06-14",
+  "url": "https://www.instagram.com/reel/CtfP0elJtSF/",
+  "summary": "Video by the organizers of the launch of the Beauchef Robotics Challenge 2023, where the club showed its robots.",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "beauchef-robotics-challenge",
+    "competition",
+    "robotics",
+    "robotics-club"
+  ],
+  "assets": {
+    "screenshots": [
+      "assets/2023/2023-06-brc-instagram-launch/screenshot-1.jpg"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2022-12-utem-instagram-robo-one",
+  "subject": "club",
+  "title": "¡La #UTEM vive la tecnología!",
+  "publisher": "UTEM",
+  "platform": "instagram",
+  "category": "community",
+  "date": "2022-12-17",
+  "url": "https://www.instagram.com/p/CmSI41suUZV/",
+  "summary": "A UTEM team took part in the fourth ROBO-ONE Latin America, a competition of biped robots in the Mercado Central of Santiago.",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "competition",
+    "robo-one",
+    "robotics",
+    "utem"
+  ],
+  "assets": {
+    "screenshots": [
+      "assets/2022/2022-12-utem-instagram-robo-one/screenshot-1.jpg"
+    ]
+  }
+}

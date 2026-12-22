@@ -1,0 +1,24 @@
+{
+  "id": "2023-08-innova-utem-instagram-impulso-club",
+  "subject": "club",
+  "title": "¡El Club de Robótica UTEM ha concluido con éxito su participación en el programa #ImpulsoUTEM!",
+  "publisher": "Innova UTEM",
+  "platform": "instagram",
+  "category": "community",
+  "date": "2023-08-10",
+  "url": "https://www.instagram.com/p/CvxmWM-rCIq/",
+  "summary": "The club finished the ImpulsoUTEM program with its project to recycle failed 3D prints into filament.",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "3d-printing",
+    "entrepreneurship",
+    "robotics-club",
+    "utem"
+  ],
+  "assets": {
+    "screenshots": [
+      "assets/2023/2023-08-innova-utem-instagram-impulso-club/screenshot-1.jpg"
+    ]
+  }
+}
