@@ -230,7 +230,7 @@
   },
   {
     "id": "2023-05-club-instagram-distrito-robot-video",
-    "subject": "club",
+    "subject": "owner",
     "title": "Resumen de nuestra experiencia en la competencia organizada por @distrito_robot",
     "publisher": "Club de Robótica UTEM",
     "platform": "instagram",
@@ -280,7 +280,7 @@
   },
   {
     "id": "2023-03-club-instagram-arduino-day",
-    "subject": "club",
+    "subject": "owner",
     "title": "Preparando la #arduinoday @fablabudechile",
     "publisher": "Club de Robótica UTEM",
     "platform": "instagram",
@@ -313,7 +313,7 @@
     "url": "https://www.instagram.com/p/CmcZz_nvyC9/",
     "summary": "Award in the innovation clubs line of the Emprende UTEM 2022 contest. The photo shows the filament recycling project, presented by Nicolás Alvarado and Sebastián Valderas.",
     "language": "es",
-    "featured": false,
+    "featured": true,
     "tags": [
       "3d-printing",
       "award",
