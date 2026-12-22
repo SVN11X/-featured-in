@@ -303,6 +303,55 @@
     }
   },
   {
+    "id": "2022-12-club-instagram-emprende-utem-award",
+    "subject": "owner",
+    "title": "Premio Concurso Emprende UTEM 2022, Linea Clubes de Innovacion",
+    "publisher": "Club de Robótica UTEM",
+    "platform": "instagram",
+    "category": "award",
+    "date": "2022-12-21",
+    "url": "https://www.instagram.com/p/CmcZz_nvyC9/",
+    "summary": "Award in the innovation clubs line of the Emprende UTEM 2022 contest. The photo shows the filament recycling project, presented by Nicolás Alvarado and Sebastián Valderas.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "3d-printing",
+      "award",
+      "entrepreneurship",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "screenshots": [
+        "assets/2022/2022-12-club-instagram-emprende-utem-award/screenshot-1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2022-12-utem-emprende-awards",
+    "subject": "club",
+    "title": "Segunda versión de Premios Emprende UTEM destaca los mejores proyectos estudiantiles",
+    "publisher": "Noticias UTEM",
+    "platform": "web",
+    "category": "award",
+    "date": "2022-12-16",
+    "url": "https://noticias.utem.cl/2022/12/16/segunda-version-de-premios-emprende-utem-destaca-los-mejores-proyectos-estudiantiles/",
+    "archive_url": "https://web.archive.org/web/20250914061624/https://noticias.utem.cl/2022/12/16/segunda-version-de-premios-emprende-utem-destaca-los-mejores-proyectos-estudiantiles/",
+    "summary": "Lists the UTEM Robotics Club among the winners of the innovation clubs line, with a prize of 700,000 Chilean pesos.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "3d-printing",
+      "award",
+      "entrepreneurship",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "pdf": "assets/2022/2022-12-utem-emprende-awards/document.pdf"
+    }
+  },
+  {
     "id": "2022-11-utem-all-chile-robot-contest",
     "subject": "owner",
     "title": "Club de Robótica UTEM: Estudiantes cosechan grandes resultados en competencia tecnológica",
