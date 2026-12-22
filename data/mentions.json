@@ -40,5 +40,90 @@
     "assets": {
       "pdf": "assets/2025/2025-10-example-press-article/document.pdf"
     }
+  },
+  {
+    "id": "2023-08-utem-robotics-club-president",
+    "title": "Sebastián Valderas Neculqueo, presidente del Club de Robótica UTEM: “Existe un alto interés de parte de la comunidad universitaria por lo que hacemos en el CRU”",
+    "publisher": "UTEM, Facultad de Ingeniería",
+    "platform": "web",
+    "category": "interview",
+    "date": "2023-08-17",
+    "url": "https://fing.utem.cl/2023/08/17/sebastian-valderas-neculqueo-presidente-del-club-de-robotica-utem-existe-un-alto-interes-de-parte-de-la-comunidad-universitaria-por-lo-que-hacemos-en-el-cru/",
+    "summary": "Interview as president of the UTEM Robotics Club about its history, its competitions and the skills gained there.",
+    "language": "es",
+    "featured": true,
+    "tags": [
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "thumbnail": "assets/2023/2023-08-utem-robotics-club-president/thumbnail.jpg",
+      "pdf": "assets/2023/2023-08-utem-robotics-club-president/document.pdf"
+    }
+  },
+  {
+    "id": "2023-06-utem-beauchef-robotic-challenge",
+    "title": "Club de Robótica UTEM presente en lanzamiento del Beauchef Robotic Challenge 2023",
+    "publisher": "Noticias UTEM",
+    "platform": "web",
+    "category": "mention",
+    "date": "2023-06-21",
+    "url": "https://noticias.utem.cl/2023/06/21/club-de-robotica-utem-presente-en-lanzamiento-del-beauchef-robotic-challenge-2023/",
+    "summary": "Quoted on the club's upcoming competitions in an article about the launch of the Beauchef Robotic Challenge 2023.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "competition",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "pdf": "assets/2023/2023-06-utem-beauchef-robotic-challenge/document.pdf"
+    }
+  },
+  {
+    "id": "2023-05-utem-robot-battle-league",
+    "title": "Destacada participación del Club de Robótica UTEM en segunda fecha de torneo especializado",
+    "publisher": "Noticias UTEM",
+    "platform": "web",
+    "category": "article",
+    "date": "2023-05-11",
+    "url": "https://noticias.utem.cl/2023/05/11/destacada-participacion-del-club-de-robotica-utem-en-segunda-fecha-de-torneo-especializado/",
+    "summary": "Third place in the BattleBots category of the Liga de Batallas Robóticas with the robot BurnBot, with several quotes.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "battlebots",
+      "competition",
+      "robotics",
+      "utem"
+    ],
+    "assets": {
+      "pdf": "assets/2023/2023-05-utem-robot-battle-league/document.pdf"
+    }
+  },
+  {
+    "id": "2022-11-utem-all-chile-robot-contest",
+    "title": "Club de Robótica UTEM: Estudiantes cosechan grandes resultados en competencia tecnológica",
+    "publisher": "Noticias UTEM",
+    "platform": "web",
+    "category": "mention",
+    "date": "2022-11-18",
+    "url": "https://noticias.utem.cl/2022/11/18/club-de-robotica-utem-cosecha-grandes-resultados-en-festival-de-robotica/",
+    "archive_url": "https://web.archive.org/web/20240221205941/https://noticias.utem.cl/2022/11/18/club-de-robotica-utem-cosecha-grandes-resultados-en-festival-de-robotica/",
+    "summary": "Named as a member and quoted after the UTEM Robotics Club took third place in the All Chile Robot Contest.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "competition",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "pdf": "assets/2022/2022-11-utem-all-chile-robot-contest/document.pdf"
+    }
   }
 ]
