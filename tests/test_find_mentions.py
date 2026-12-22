@@ -1,4 +1,6 @@
 import json
+import urllib.error
+import urllib.request
 
 import find_mentions
 import pytest
@@ -40,6 +42,11 @@ def test_wordpress_needs_the_full_name():
     assert found == [Candidate("https://example.com/a", "A “title”", "2023-05-11")]
 
 
+def test_name_without_accents_is_found():
+    posts = [post({"rendered": "indica SEBASTIAN VALDERAS."})]
+    assert len(parse_wordpress(json.dumps(posts).encode(), NAMES)) == 1
+
+
 def test_alert_gives_the_real_address_and_clean_title():
     expected = Candidate(
         "https://www.instagram.com/p/abc/", "Robots of Sebastián Valderas & team someone", "2026-12-01"
@@ -53,6 +60,7 @@ def test_alert_gives_the_real_address_and_clean_title():
         "https://es.linkedin.com/posts/a_b-1/",
         "http://www.linkedin.com/posts/a_b-1?utm_source=share&trk=x",
         "https://linkedin.com/posts/a_b-1",
+        "https://es-la.linkedin.com/posts/a%5Fb-1",
     ],
 )
 def test_same_page_has_the_same_key(url):
@@ -66,14 +74,43 @@ def test_query_that_names_the_page_is_kept():
 def test_known_copied_excluded_and_invalid_pages_are_dropped():
     found = [
         Candidate("https://a.com/known/", "Other", ""),
-        Candidate("https://copy.com/x", "Same: Title", ""),
+        Candidate("https://copy.com/x", "The same: Long title", ""),
         Candidate("https://www.linkedin.com/in/someone", "Profile", ""),
         Candidate("javascript:alert(1)", "Bad", ""),
         Candidate("https://a.com/new", "New", ""),
         Candidate("https://a.com/new?utm_source=x", "New again", ""),
     ]
-    known = [("https://a.com/known", ""), ("https://a.com/y", "Same title")]
+    known = [("https://a.com/known", ""), ("https://a.com/y", "The same long title")]
     assert [item.url for item in select_new(found, known, ["linkedin.com/in/"])] == ["https://a.com/new"]
+
+
+def test_repeated_title_only_means_a_copy_on_news_sites():
+    found = [
+        Candidate("https://a.com/1", "Instagram", ""),
+        Candidate("https://b.com/2", "Instagram", ""),
+        Candidate("https://linkedin.com/posts/1", "UTEM on LinkedIn: robots and more", ""),
+        Candidate("https://linkedin.com/posts/2", "UTEM on LinkedIn: robots and more", ""),
+    ]
+    assert select_new(found, [], []) == found
+
+
+def test_address_with_accents_is_kept():
+    found = [Candidate("https://linkedin.com/posts/tecnol\u00f3gica_1", "A post", "")]
+    assert select_new(found, [], [])[0].url == "https://linkedin.com/posts/tecnol%C3%B3gica_1"
+
+
+def test_slow_site_is_tried_again(monkeypatch):
+    calls = []
+
+    def fail(request, timeout):
+        calls.append(request)
+        raise urllib.error.URLError("timed out")
+
+    monkeypatch.setattr(urllib.request, "urlopen", fail)
+    monkeypatch.setattr(find_mentions.time, "sleep", lambda seconds: None)
+    with pytest.raises(urllib.error.URLError):
+        find_mentions.fetch("https://example.com")
+    assert len(calls) == find_mentions.ATTEMPTS
 
 
 def test_issue_can_be_read_by_add_mention():
