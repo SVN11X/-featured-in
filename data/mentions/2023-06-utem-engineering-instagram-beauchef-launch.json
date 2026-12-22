@@ -1,0 +1,24 @@
+{
+  "id": "2023-06-utem-engineering-instagram-beauchef-launch",
+  "subject": "club",
+  "title": "¡Hoy fue un día emocionante para @roboticautem!",
+  "publisher": "UTEM, Facultad de Ingeniería",
+  "platform": "instagram",
+  "category": "community",
+  "date": "2023-06-14",
+  "url": "https://www.instagram.com/p/CtfGowaviqM/",
+  "summary": "Faculty post about the club showing its robots at the launch of the fourth Beauchef Robotics Challenge.",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "beauchef-robotics-challenge",
+    "robotics",
+    "robotics-club",
+    "utem"
+  ],
+  "assets": {
+    "screenshots": [
+      "assets/2023/2023-06-utem-engineering-instagram-beauchef-launch/screenshot-1.jpg"
+    ]
+  }
+}

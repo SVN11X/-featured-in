@@ -3,7 +3,7 @@
 
 Publications by third parties that mention, interview or feature [Sebastián Valderas](https://github.com/SVN11X), and a separate list about the UTEM Robotics Club. Each entry links to the original and, when there is one, to a backup.
 
-**4** appearances · **1** platform · **4** about the club
+**4** appearances · **1** platform · **8** about the club
 
 ![Web 4](https://img.shields.io/badge/Web-4-4B5563)
 
@@ -75,12 +75,32 @@ Third place in the BattleBots category of the Liga de Batallas Robóticas with t
 - ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2) **[¡Emocionantes batallas vividas por el Club de #RoboticaUTEM!](<https://es.linkedin.com/posts/universidad-tecnol%C3%B3gica-metropolitana_roboticautem-robots-battlebots-activity-7133917005249699840-vqfg>)**<br>
   Universidad Tecnológica Metropolitana · Community · 2023-11-24<br>
   University post about the club's first and third place in BattleBots, and second in the open category.<br>
-  [Original](<https://es.linkedin.com/posts/universidad-tecnol%C3%B3gica-metropolitana_roboticautem-robots-battlebots-activity-7133917005249699840-vqfg>)
+  [Original](<https://es.linkedin.com/posts/universidad-tecnol%C3%B3gica-metropolitana_roboticautem-robots-battlebots-activity-7133917005249699840-vqfg>) · [Screenshot](assets/2023/2023-11-utem-linkedin-battlebots/screenshot-1.jpg)
 
 - ![Web](https://img.shields.io/badge/Web-4B5563) **[Club de Robótica UTEM se luce en el Beauchef Robotics Challenge](<https://noticias.utem.cl/2023/11/23/club-de-robotica-utem-se-luce-en-el-beauchef-robotics-challenge/>)**<br>
   Noticias UTEM · Community · 2023-11-23<br>
   First and third place in BattleBots, and second in the open category.<br>
   [Original](<https://noticias.utem.cl/2023/11/23/club-de-robotica-utem-se-luce-en-el-beauchef-robotics-challenge/>) · [PDF](assets/2023/2023-11-utem-club-beauchef-robotics-challenge/document.pdf)
+
+- ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2) **[¡El club de #RobóticaUTEM tuvo una excelente jornada!](<https://es.linkedin.com/posts/universidad-tecnol%C3%B3gica-metropolitana_rob%C3%B3ticautem-utem-robots-activity-7074881191505485824-9kvc>)**<br>
+  Universidad Tecnológica Metropolitana · Community · 2023-06-14<br>
+  University post on LinkedIn about the same launch of the fourth Beauchef Robotics Challenge.<br>
+  [Original](<https://es.linkedin.com/posts/universidad-tecnol%C3%B3gica-metropolitana_rob%C3%B3ticautem-utem-robots-activity-7074881191505485824-9kvc>) · [Screenshot](assets/2023/2023-06-utem-linkedin-beauchef-launch/screenshot-1.jpg)
+
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[¡@roboticautem tuvo una excelente jornada!](<https://www.instagram.com/p/CtfO5xGPYFn/>)**<br>
+  UTEM · Community · 2023-06-14<br>
+  University post about the club showing its robots at the launch of the fourth Beauchef Robotics Challenge.<br>
+  [Original](<https://www.instagram.com/p/CtfO5xGPYFn/>) · [Screenshot](assets/2023/2023-06-utem-instagram-beauchef-launch/screenshot-1.jpg)
+
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[¡Hoy fue un día emocionante para @roboticautem!](<https://www.instagram.com/p/CtfGowaviqM/>)**<br>
+  UTEM, Facultad de Ingeniería · Community · 2023-06-14<br>
+  Faculty post about the club showing its robots at the launch of the fourth Beauchef Robotics Challenge.<br>
+  [Original](<https://www.instagram.com/p/CtfGowaviqM/>) · [Screenshot](assets/2023/2023-06-utem-engineering-instagram-beauchef-launch/screenshot-1.jpg)
+
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[Video resumen de Liga de Batallas Roboticas](<https://www.instagram.com/reel/CsCBjxOgYxm/>)**<br>
+  Club de Robótica UTEM · Community · 2023-05-09<br>
+  Video by the club about its first and third place in the Liga de Batallas Robóticas.<br>
+  [Original](<https://www.instagram.com/reel/CsCBjxOgYxm/>) · [Screenshot](assets/2023/2023-05-club-instagram-robot-battle-league/screenshot-1.jpg)
 
 </details>
 

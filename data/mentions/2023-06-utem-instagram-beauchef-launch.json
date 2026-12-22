@@ -1,0 +1,24 @@
+{
+  "id": "2023-06-utem-instagram-beauchef-launch",
+  "subject": "club",
+  "title": "¡@roboticautem tuvo una excelente jornada!",
+  "publisher": "UTEM",
+  "platform": "instagram",
+  "category": "community",
+  "date": "2023-06-14",
+  "url": "https://www.instagram.com/p/CtfO5xGPYFn/",
+  "summary": "University post about the club showing its robots at the launch of the fourth Beauchef Robotics Challenge.",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "beauchef-robotics-challenge",
+    "robotics",
+    "robotics-club",
+    "utem"
+  ],
+  "assets": {
+    "screenshots": [
+      "assets/2023/2023-06-utem-instagram-beauchef-launch/screenshot-1.jpg"
+    ]
+  }
+}
