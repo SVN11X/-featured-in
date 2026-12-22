@@ -3,39 +3,48 @@
 
 Publications by third parties that mention, interview or feature [Sebastián Valderas](https://github.com/SVN11X). Each entry links to the original and, when there is one, to a backup.
 
-**2** appearances · **2** platforms
+**4** appearances · **1** platform
 
-![LinkedIn 1](https://img.shields.io/badge/LinkedIn-1-0A66C2)
-![Press 1](https://img.shields.io/badge/Press-1-1F2937)
+![Web 4](https://img.shields.io/badge/Web-4-4B5563)
 
 ## Highlights
 
-### [\[Example\] Interview about a student robotics project](<https://example.com/linkedin/robotics-interview>)
+### [Sebastián Valderas Neculqueo, presidente del Club de Robótica UTEM: “Existe un alto interés de parte de la comunidad universitaria por lo que hacemos en el CRU”](<https://fing.utem.cl/2023/08/17/sebastian-valderas-neculqueo-presidente-del-club-de-robotica-utem-existe-un-alto-interes-de-parte-de-la-comunidad-universitaria-por-lo-que-hacemos-en-el-cru/>)
 
-<img src="assets/2026/2026-03-example-robotics-interview/thumbnail.png" alt="" width="240">
+<img src="assets/2023/2023-08-utem-robotics-club-president/thumbnail.jpg" alt="" width="240">
 
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2) Example University · Interview · 2026-03-18
+![Web](https://img.shields.io/badge/Web-4B5563) UTEM, Facultad de Ingeniería · Interview · 2023-08-17
 
-Placeholder record. It shows a highlighted interview with a thumbnail, a screenshot and an archived copy.
+Interview as president of the UTEM Robotics Club about its history, its competitions and the skills gained there.
 
-[Original](<https://example.com/linkedin/robotics-interview>) · [Web archive](<https://example.com/archive/robotics-interview>) · [Screenshot](assets/2026/2026-03-example-robotics-interview/screenshot-1.png)
+[Original](<https://fing.utem.cl/2023/08/17/sebastian-valderas-neculqueo-presidente-del-club-de-robotica-utem-existe-un-alto-interes-de-parte-de-la-comunidad-universitaria-por-lo-que-hacemos-en-el-cru/>) · [PDF](assets/2023/2023-08-utem-robotics-club-president/document.pdf)
 
 ## All appearances
 
-### 2026
+### 2023
 
-- ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2) **[\[Example\] Interview about a student robotics project](<https://example.com/linkedin/robotics-interview>)**<br>
-  Example University · Interview · 2026-03-18<br>
-  Placeholder record. It shows a highlighted interview with a thumbnail, a screenshot and an archived copy.<br>
-  [Original](<https://example.com/linkedin/robotics-interview>) · [Web archive](<https://example.com/archive/robotics-interview>) · [Screenshot](assets/2026/2026-03-example-robotics-interview/screenshot-1.png)
+- ![Web](https://img.shields.io/badge/Web-4B5563) **[Sebastián Valderas Neculqueo, presidente del Club de Robótica UTEM: “Existe un alto interés de parte de la comunidad universitaria por lo que hacemos en el CRU”](<https://fing.utem.cl/2023/08/17/sebastian-valderas-neculqueo-presidente-del-club-de-robotica-utem-existe-un-alto-interes-de-parte-de-la-comunidad-universitaria-por-lo-que-hacemos-en-el-cru/>)**<br>
+  UTEM, Facultad de Ingeniería · Interview · 2023-08-17<br>
+  Interview as president of the UTEM Robotics Club about its history, its competitions and the skills gained there.<br>
+  [Original](<https://fing.utem.cl/2023/08/17/sebastian-valderas-neculqueo-presidente-del-club-de-robotica-utem-existe-un-alto-interes-de-parte-de-la-comunidad-universitaria-por-lo-que-hacemos-en-el-cru/>) · [PDF](assets/2023/2023-08-utem-robotics-club-president/document.pdf)
+
+- ![Web](https://img.shields.io/badge/Web-4B5563) **[Club de Robótica UTEM presente en lanzamiento del Beauchef Robotic Challenge 2023](<https://noticias.utem.cl/2023/06/21/club-de-robotica-utem-presente-en-lanzamiento-del-beauchef-robotic-challenge-2023/>)**<br>
+  Noticias UTEM · Mention · 2023-06-21<br>
+  Quoted on the club's upcoming competitions in an article about the launch of the Beauchef Robotic Challenge 2023.<br>
+  [Original](<https://noticias.utem.cl/2023/06/21/club-de-robotica-utem-presente-en-lanzamiento-del-beauchef-robotic-challenge-2023/>) · [PDF](assets/2023/2023-06-utem-beauchef-robotic-challenge/document.pdf)
+
+- ![Web](https://img.shields.io/badge/Web-4B5563) **[Destacada participación del Club de Robótica UTEM en segunda fecha de torneo especializado](<https://noticias.utem.cl/2023/05/11/destacada-participacion-del-club-de-robotica-utem-en-segunda-fecha-de-torneo-especializado/>)**<br>
+  Noticias UTEM · Article · 2023-05-11<br>
+  Third place in the BattleBots category of the Liga de Batallas Robóticas with the robot BurnBot, with several quotes.<br>
+  [Original](<https://noticias.utem.cl/2023/05/11/destacada-participacion-del-club-de-robotica-utem-en-segunda-fecha-de-torneo-especializado/>) · [PDF](assets/2023/2023-05-utem-robot-battle-league/document.pdf)
 
 <details>
-<summary><strong>2025</strong> (1)</summary>
+<summary><strong>2022</strong> (1)</summary>
 
-- ![Press](https://img.shields.io/badge/Press-1F2937) **[\[Example\] Press article about an automation workshop](<https://example.com/news/automation-workshop>)**<br>
-  Example News · Article · 2025-10-07<br>
-  Placeholder record. It shows a press article from an earlier year, backed up as a PDF.<br>
-  [Original](<https://example.com/news/automation-workshop>) · [PDF](assets/2025/2025-10-example-press-article/document.pdf)
+- ![Web](https://img.shields.io/badge/Web-4B5563) **[Club de Robótica UTEM: Estudiantes cosechan grandes resultados en competencia tecnológica](<https://noticias.utem.cl/2022/11/18/club-de-robotica-utem-cosecha-grandes-resultados-en-festival-de-robotica/>)**<br>
+  Noticias UTEM · Mention · 2022-11-18<br>
+  Named as a member and quoted after the UTEM Robotics Club took third place in the All Chile Robot Contest.<br>
+  [Original](<https://noticias.utem.cl/2022/11/18/club-de-robotica-utem-cosecha-grandes-resultados-en-festival-de-robotica/>) · [Web archive](<https://web.archive.org/web/20240221205941/https://noticias.utem.cl/2022/11/18/club-de-robotica-utem-cosecha-grandes-resultados-en-festival-de-robotica/>) · [PDF](assets/2022/2022-11-utem-all-chile-robot-contest/document.pdf)
 
 </details>
 

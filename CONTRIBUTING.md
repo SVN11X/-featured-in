@@ -49,14 +49,6 @@ python scripts/build_readme.py
 
 If you edit a file on the GitHub website, a workflow rebuilds the page after the change reaches `main`. A pull request with outdated files fails the CI, so rebuild before you open one.
 
-## Remove the example data
-
-```powershell
-Remove-Item data/mentions/*-example-*.json
-Remove-Item assets/*/*-example-* -Recurse
-python scripts/build_readme.py
-```
-
 ## Change the name or language of the page
 
 Edit `data/config.json` and rebuild. `language` accepts `en` or `es`. The titles and summaries stay as you wrote them.
