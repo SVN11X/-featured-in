@@ -1,5 +1,16 @@
 {
   "name": "Sebastián Valderas",
   "github": "SVN11X",
-  "language": "en"
+  "language": "en",
+  "search": {
+    "names": ["Sebastián Valderas", "Valderas Neculqueo"],
+    "wordpress": [
+      "https://fing.utem.cl",
+      "https://noticias.utem.cl",
+      "https://www.utem.cl",
+      "https://innova.utem.cl",
+      "https://vtte.utem.cl"
+    ],
+    "exclude": ["github.com/SVN11X", "svn11x.github.io", "linkedin.com/in/", "transparencia.utem.cl"]
+  }
 }

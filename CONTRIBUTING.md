@@ -39,6 +39,42 @@ Open a "New mention" issue with the link. Later, on the computer, use its answer
 python scripts/add_mention.py --from-issue 12
 ```
 
+## Search automatically
+
+Every Monday a workflow searches the UTEM sites and your Google Alerts, and opens an issue for each new page. For each issue, do one of these:
+
+- It is about you: run `python scripts/add_mention.py --from-issue NUMBER`, commit, push and close the issue.
+- It is not: close the issue. That page is never proposed again.
+
+The issues are public, like the repository. To search now, run the workflow by hand:
+
+```powershell
+gh workflow run find-mentions.yml
+```
+
+### Cover social networks, once
+
+LinkedIn, Instagram and Facebook forbid robots, so the search uses Google Alerts, which is free. It finds only public posts that Google indexed.
+
+1. Open `https://www.google.com/alerts` and create one alert for each of these searches. In "Show options", choose "Deliver to: RSS feed" and "How many: All results".
+
+   ```text
+   "Sebastián Valderas" (UTEM OR robótica OR robot OR PwC)
+   "Sebastián Valderas" site:linkedin.com/posts
+   "Sebastián Valderas" site:instagram.com
+   "Sebastián Valderas" site:facebook.com
+   "Sebastián Valderas" site:youtube.com
+   ```
+
+2. Copy the address of each RSS icon.
+3. Run this command and paste the addresses in one line, separated by spaces. They stay in a GitHub secret, a value that nobody can read later.
+
+   ```powershell
+   gh secret set ALERT_FEEDS
+   ```
+
+GitHub pauses scheduled workflows after 60 days without changes in a public repository. It sends an email, and the Actions tab has a button to turn it on again.
+
 ## Edit or remove a publication
 
 Edit or delete its file in `data/mentions/`. If you delete it, delete its folder in `assets/` too. Then rebuild:

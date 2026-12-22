@@ -1,5 +1,68 @@
 [
   {
+    "id": "2024-01-utem-club-all-chile-robot-contest",
+    "title": "Club de Robótica UTEM llega a la final del All Chile Robot Contest",
+    "publisher": "UTEM, Facultad de Ingeniería",
+    "platform": "web",
+    "category": "community",
+    "date": "2024-01-18",
+    "url": "https://fing.utem.cl/2024/01/18/club-de-robotica-utem-llega-a-la-final-del-all-chile-robot-contest/",
+    "summary": "About the UTEM Robotics Club, without naming the owner. First place in Robot GP and a place in the Robotracer final.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "competition",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "pdf": "assets/2024/2024-01-utem-club-all-chile-robot-contest/document.pdf"
+    }
+  },
+  {
+    "id": "2023-11-uchile-student-robotics-festival",
+    "title": "Festival de Robótica Estudiantil reúne a exponentes universitarios en la U. de Chile",
+    "publisher": "Universidad de Chile, Facultad de Ciencias Físicas y Matemáticas",
+    "platform": "web",
+    "category": "community",
+    "date": "2023-11-27",
+    "url": "https://ingenieria.uchile.cl/noticias/211696/festival-de-robotica-estudiantil-reune-a-exponentes-universitarios",
+    "summary": "About the festival, without naming the owner. UTEM teams took first and third place in the university category.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "competition",
+      "robotics",
+      "utem"
+    ],
+    "assets": {
+      "pdf": "assets/2023/2023-11-uchile-student-robotics-festival/document.pdf"
+    }
+  },
+  {
+    "id": "2023-11-utem-club-beauchef-robotics-challenge",
+    "title": "Club de Robótica UTEM se luce en el Beauchef Robotics Challenge",
+    "publisher": "Noticias UTEM",
+    "platform": "web",
+    "category": "community",
+    "date": "2023-11-23",
+    "url": "https://noticias.utem.cl/2023/11/23/club-de-robotica-utem-se-luce-en-el-beauchef-robotics-challenge/",
+    "summary": "About the UTEM Robotics Club, without naming the owner. First and third place in BattleBots, and second in the open category.",
+    "language": "es",
+    "featured": false,
+    "tags": [
+      "battlebots",
+      "competition",
+      "robotics",
+      "robotics-club",
+      "utem"
+    ],
+    "assets": {
+      "pdf": "assets/2023/2023-11-utem-club-beauchef-robotics-challenge/document.pdf"
+    }
+  },
+  {
     "id": "2023-08-utem-robotics-club-president",
     "title": "Sebastián Valderas Neculqueo, presidente del Club de Robótica UTEM: “Existe un alto interés de parte de la comunidad universitaria por lo que hacemos en el CRU”",
     "publisher": "UTEM, Facultad de Ingeniería",

@@ -8,7 +8,9 @@ Status: draft.
 
 ```mermaid
 flowchart LR
-  issue[New mention issue] -. defaults .-> add[add_mention.py]
+  sources[UTEM sites and Google Alerts] --> find[find_mentions.py]
+  find -- one per page --> issue[New mention issue]
+  issue -. defaults .-> add[add_mention.py]
   add --> records[data/mentions/*.json]
   add --> assets[assets/YYYY/id/]
   records --> validate[validate.py]
@@ -19,10 +21,11 @@ flowchart LR
   build --> ignore[.lycheeignore]
 ```
 
-1. The owner runs `scripts/add_mention.py` and answers the questions.
-2. It copies the backups, writes one record and validates all the data. If something fails, it removes what it created.
-3. It rebuilds the generated files.
-4. In a pull request, the CI fails if a generated file does not match the data. On `main`, a workflow rebuilds and commits it.
+1. Every Monday, `scripts/find_mentions.py` searches the sources and opens an issue for each new page. The owner can also open one by hand.
+2. The owner closes the issue to discard it, or runs `scripts/add_mention.py` and answers the questions.
+3. It copies the backups, writes one record and validates all the data. If something fails, it removes what it created.
+4. It rebuilds the generated files.
+5. In a pull request, the CI fails if a generated file does not match the data. On `main`, a workflow rebuilds and commits it.
 
 ## Parts
 
@@ -30,6 +33,8 @@ flowchart LR
 - `schemas/mention.schema.json`: the shape of a record.
 - `scripts/validate.py`: the schema, plus unique ids, matching names and assets that exist.
 - `scripts/build_readme.py`: writes the README, the compiled JSON and the list of links that the standard's link checker must skip.
+- `scripts/find_mentions.py`: the automatic search. `data/config.json` holds the names, sites and exclusions.
+- `.github/workflows/find-mentions.yml`: runs the search every week.
 - `templates/README.md.j2`: the design of the page.
 - `.github/workflows/ci.yml`: runs every check.
 - `.github/workflows/update-readme.yml`: repairs the generated files on `main`.
@@ -44,6 +49,7 @@ flowchart LR
 
 ## Not covered
 
+- It does not open LinkedIn, Instagram or Facebook. It only sees the posts that Google indexed, which are a small part (`docs/decisions/0003-search-without-scraping.md`).
 - It does not take screenshots or save pages in the Wayback Machine.
 - It does not resize or compress images.
 - It does not turn an issue into a record without the owner, because anyone can open an issue in a public repository.

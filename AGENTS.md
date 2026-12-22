@@ -8,7 +8,7 @@ Instructions for any AI agent working in this repository. People read it too.
 - Standard: SVN11X/standards@v1. Setup: done.
 
 ## Goal
-- Vision: Archive, back up and show the third-party publications where Sebastián Valderas is mentioned, interviewed or featured.
+- Vision: Archive, back up and show the third-party publications where Sebastián Valderas is mentioned, interviewed or featured. It also includes publications about the results of the UTEM Robotics Club, even when they do not name the owner.
 - Non-goals: not written yet. Ask the owner before decisions that depend on it.
 - Priorities: not written yet. Ask the owner before decisions that depend on it.
 - Full text: docs/goals.md. Read it before planning.

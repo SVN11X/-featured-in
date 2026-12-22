@@ -10,4 +10,5 @@ All notable changes to this project are documented here. The format follows [Kee
 - Commands to add, validate and render mentions.
 - Generated README with highlights and a list by year, in English or Spanish.
 - CI, automatic README updates on `main` and an issue form for new mentions.
-- Four UTEM publications from 2022 and 2023.
+- Four UTEM publications from 2022 and 2023, and three about the results of its Robotics Club.
+- Weekly search of UTEM sites and Google Alerts that opens an issue for each new page.

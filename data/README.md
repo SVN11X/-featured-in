@@ -2,7 +2,7 @@
 
 Source of truth of the archive.
 
-- Goes here: `mentions/`, with one JSON file per publication, and `config.json`, with the name, GitHub user and language of the page.
+- Goes here: `mentions/`, with one JSON file per publication, and `config.json`, with the name, GitHub user and language of the page, and the names and sites of the automatic search.
 - Generated here: `mentions.json`, every record in one list, newest first. Other repositories read this file. Do not edit it by hand.
 - Does not go here: screenshots and PDFs (`assets/`).
 - Naming: `mentions/YYYY-MM-slug.json`, the same as the `id` of the record.
