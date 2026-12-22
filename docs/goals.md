@@ -9,7 +9,7 @@ Archive, back up and show the third-party publications where Sebastián Valderas
 ## Users
 
 - The owner, who adds publications.
-- People who read the public page.
+- Recruiters and professional contacts, who read the public page.
 - Other repositories, such as a portfolio website or a CV pipeline, that read the data.
 
 ## Objectives
@@ -31,7 +31,8 @@ TODO(owner): What this repository will deliberately not do.
 
 ## Priorities
 
-TODO(owner): Ordered trade-offs, for example "clarity over performance".
+1. Show the career of the owner to recruiters and contacts.
+2. Keep the archive of the UTEM Robotics Club, which is secondary.
 
 ## Constraints
 

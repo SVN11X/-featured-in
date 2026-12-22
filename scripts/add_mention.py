@@ -14,6 +14,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 
+from archive_mentions import archive, with_copy
 from build_readme import build
 from mentions import ROOT, load_schema, make_validator, to_json, write_text
 from validate import validate
@@ -22,6 +23,8 @@ PLATFORM_HOSTS = {
     "linkedin.com": "linkedin",
     "lnkd.in": "linkedin",
     "instagram.com": "instagram",
+    "facebook.com": "facebook",
+    "fb.watch": "facebook",
     "youtube.com": "youtube",
     "youtu.be": "youtube",
     "x.com": "x",
@@ -33,6 +36,7 @@ IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
 # Labels of .github/ISSUE_TEMPLATE/new-mention.yml and the field each one fills.
 ISSUE_LABELS = {
     "Link": "url",
+    "Subject": "subject",
     "Title": "title",
     "Publisher": "publisher",
     "Platform": "platform",
@@ -96,6 +100,15 @@ def read_issue(number: int) -> dict[str, str]:
     return parse_issue(result.stdout)
 
 
+def close_issue(number: int) -> None:
+    """Close the issue of an added mention. The mention is already saved, so a failure only prints a reminder."""
+    try:
+        subprocess.run(["gh", "issue", "close", str(number)], cwd=ROOT, capture_output=True, check=True)
+        print(f"Closed issue {number}")
+    except (FileNotFoundError, subprocess.CalledProcessError):
+        print(f"Could not close issue {number}. Close it on GitHub.", file=sys.stderr)
+
+
 def clean_path(text: str) -> Path:
     """Accept a path typed by hand or dropped on the terminal. PowerShell adds quotes and sometimes '& '."""
     return Path(text.strip().removeprefix("& ").strip("'\"")).expanduser()
@@ -141,6 +154,7 @@ def ask_record(answers: dict[str, str]) -> dict:
 
     record: dict = {"id": ""}
     url = field("url", "Link")
+    record["subject"] = field("subject", "Subject, the owner or only the club", "owner")
     record["title"] = field("title", "Title")
     record["publisher"] = field("publisher", "Publisher")
     record["platform"] = field("platform", "Platform", guess_platform(url))
@@ -241,11 +255,24 @@ def main() -> int:
         description="Add a mention by answering questions. Press Enter to accept the value in brackets.",
         epilog="Exit codes: 0 added, 1 error or cancelled, 2 wrong arguments.",
     )
-    parser.add_argument("--from-issue", type=int, metavar="NUMBER", help="take the defaults from a 'New mention' issue")
+    parser.add_argument(
+        "--from-issue",
+        type=int,
+        metavar="NUMBER",
+        help="take the defaults from a 'New mention' issue, and close it at the end",
+    )
     args = parser.parse_args()
     try:
         record = ask_record(read_issue(args.from_issue) if args.from_issue else {})
-        path = save_mention(record, ask_files())
+        files = ask_files()
+        if "archive_url" not in record:
+            print("Looking for a copy in the Wayback Machine. It can take up to two minutes.")
+            copy = archive(record["url"], record["platform"])
+            if copy:
+                record = with_copy(record, copy)
+            else:
+                print("No copy for now. Try later with: python scripts/archive_mentions.py")
+        path = save_mention(record, files)
     except AddError as error:
         print(f"Error: {error}", file=sys.stderr)
         return 1
@@ -253,6 +280,8 @@ def main() -> int:
         print("\nCancelled. Nothing was saved.", file=sys.stderr)
         return 1
     print(f"Added {path.relative_to(ROOT).as_posix()} and rebuilt README.md")
+    if args.from_issue:
+        close_issue(args.from_issue)
     return 0
 
 

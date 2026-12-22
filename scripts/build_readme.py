@@ -24,6 +24,12 @@ def escape_markdown(text: str) -> str:
     return re.sub(r"([\\`*_\[\]<>|~])", r"\\\1", text)
 
 
+def by_year(mentions: list[dict], subject: str) -> list[tuple[str, list[dict]]]:
+    """Group the mentions of one subject by year, in the order they come."""
+    chosen = [mention for mention in mentions if mention["subject"] == subject]
+    return [(year, list(group)) for year, group in groupby(chosen, key=lambda mention: mention["date"][:4])]
+
+
 def render_readme(mentions: list[dict], config: dict, root: Path = ROOT) -> str:
     """Render the page from data only. It never reads the clock, so equal data gives an equal file."""
     templates = root / "templates"
@@ -36,13 +42,14 @@ def render_readme(mentions: list[dict], config: dict, root: Path = ROOT) -> str:
         keep_trailing_newline=True,
     )
     environment.filters["md"] = escape_markdown
-    platforms = Counter(mention["platform"] for mention in mentions)
+    platforms = Counter(mention["platform"] for mention in mentions if mention["subject"] == "owner")
     text = environment.get_template("README.md.j2").render(
         config=config,
         labels=labels[config["language"]],
         mentions=mentions,
         featured=[mention for mention in mentions if mention["featured"]],
-        years=[(year, list(group)) for year, group in groupby(mentions, key=lambda mention: mention["date"][:4])],
+        owner=by_year(mentions, "owner"),
+        club=by_year(mentions, "club"),
         platforms=sorted(platforms.items(), key=lambda item: (-item[1], item[0])),
     )
     return re.sub(r"\n{3,}", "\n\n", text)

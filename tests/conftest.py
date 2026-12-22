@@ -20,6 +20,7 @@ def make_record():
     def make(**changes):
         record = {
             "id": "2026-05-talk",
+            "subject": "owner",
             "title": "A talk",
             "publisher": "A university",
             "platform": "web",

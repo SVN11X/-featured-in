@@ -13,13 +13,17 @@ import json
 import logging
 import os
 import re
+import string
 import subprocess
 import sys
+import time
+import unicodedata
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ElementTree
 from pathlib import Path
 from typing import NamedTuple
-from urllib.parse import parse_qs, parse_qsl, urlencode, urlsplit
+from urllib.parse import parse_qs, parse_qsl, quote, unquote, urlencode, urlsplit
 
 from add_mention import guess_platform, parse_issue, slugify
 from mentions import ROOT, load_mentions, load_schema, make_validator
@@ -29,6 +33,7 @@ log = logging.getLogger("find_mentions")
 ATOM = "{http://www.w3.org/2005/Atom}"
 TRACKING = re.compile(r"^(utm_.*|igshid|igsh|fbclid|gclid|trk|rcm)$")
 MAX_ISSUES = 10
+ATTEMPTS = 3
 
 
 class Candidate(NamedTuple):
@@ -43,18 +48,36 @@ def plain_text(markup: str) -> str:
     return " ".join(text.replace("@", "").split())
 
 
+def fold(text: str) -> str:
+    """Lowercase and drop accents, because many sites write the name without them."""
+    decomposed = unicodedata.normalize("NFKD", text.casefold())
+    return "".join(char for char in decomposed if not unicodedata.combining(char))
+
+
 def url_key(url: str) -> str:
     """Return a form that is equal for the same page with another subdomain, tracking or final slash."""
     parts = urlsplit(url)
-    host = re.sub(r"^(www|m|[a-z]{2})\.(?=[^.]+\.)", "", (parts.hostname or "").lower())
+    host = re.sub(r"^(www|m|[a-z]{2}(-[a-z]{2})?)\.(?=[^.]+\.)", "", (parts.hostname or "").lower())
     query = urlencode([(key, value) for key, value in parse_qsl(parts.query) if not TRACKING.match(key)])
-    return f"{host}{parts.path.rstrip('/')}{'?' + query if query else ''}"
+    return f"{host}{unquote(parts.path).rstrip('/')}{'?' + query if query else ''}"
+
+
+def read(request: urllib.request.Request) -> bytes:
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return response.read()
 
 
 def fetch(url: str) -> bytes:
+    """Download a page. It tries again after a timeout, but not when the site gives an answer."""
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; featured-in)"})
-    with urllib.request.urlopen(request, timeout=30) as response:
-        return response.read()
+    for attempt in range(1, ATTEMPTS):
+        try:
+            return read(request)
+        except urllib.error.HTTPError:
+            raise
+        except OSError:
+            time.sleep(5 * attempt)
+    return read(request)
 
 
 def parse_wordpress(payload: bytes, names: list[str]) -> list[Candidate]:
@@ -62,8 +85,8 @@ def parse_wordpress(payload: bytes, names: list[str]) -> list[Candidate]:
     found = []
     for post in json.loads(payload):
         title = plain_text(post["title"]["rendered"])
-        text = f"{title} {plain_text(post['content']['rendered'])}".lower()
-        if any(name.lower() in text for name in names):
+        text = f"{title} {plain_text(post['content']['rendered'])}"
+        if any(fold(name) in fold(text) for name in names):
             found.append(Candidate(post["link"], title, post["date"][:10]))
     return found
 
@@ -102,15 +125,25 @@ def search_sources(search: dict, feeds: list[str]) -> tuple[list[Candidate], int
     return found, failed
 
 
+def copy_key(url: str, title: str) -> str:
+    """Return the title when it can identify a copy of an article on another site, or an empty text.
+
+    Social networks repeat titles, and short ones such as "Instagram" say nothing about the page.
+    """
+    slug = slugify(title)
+    return slug if guess_platform(url) == "web" and slug.count("-") >= 3 else ""
+
+
 def select_new(found: list[Candidate], known: list[tuple[str, str]], excluded: list[str]) -> list[Candidate]:
-    """Drop invalid, excluded and known pages. The title finds copies of an article on another site."""
+    """Drop invalid, excluded and known pages, and copies of an article on another site."""
     schema = load_schema()
     link = make_validator({**schema["properties"]["url"], "$defs": schema["$defs"]})
     urls = {url_key(url) for url, _ in known}
-    titles = {slugify(title) for _, title in known if title}
+    titles = {copy_key(url, title) for url, title in known} - {""}
     new = []
     for candidate in found:
-        key, title = url_key(candidate.url), slugify(candidate.title)
+        candidate = candidate._replace(url=quote(candidate.url, safe=string.punctuation))
+        key, title = url_key(candidate.url), copy_key(candidate.url, candidate.title)
         if not link.is_valid(candidate.url) or any(key.startswith(prefix) for prefix in excluded):
             continue
         if key in urls or title in titles:

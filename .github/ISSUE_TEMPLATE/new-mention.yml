@@ -14,6 +14,12 @@ body:
       placeholder: https://
     validations:
       required: true
+  - type: dropdown
+    id: subject
+    attributes:
+      label: Subject
+      description: Choose club when it does not name the owner.
+      options: [owner, club]
   - type: input
     id: title
     attributes:
@@ -27,7 +33,7 @@ body:
     id: platform
     attributes:
       label: Platform
-      options: [linkedin, instagram, web, youtube, podcast, press, x, other]
+      options: [linkedin, instagram, facebook, web, youtube, podcast, press, x, other]
   - type: dropdown
     id: category
     attributes:
