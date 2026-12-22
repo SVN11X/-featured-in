@@ -3,9 +3,9 @@
 
 Publications by third parties that mention, interview or feature [Sebastián Valderas](https://github.com/SVN11X), and a separate list about the UTEM Robotics Club. Each entry links to the original and, when there is one, to a backup.
 
-**14** appearances · **3** platforms · **14** about the club
+**23** appearances · **3** platforms · **5** about the club
 
-![Instagram 9](https://img.shields.io/badge/Instagram-9-C13584)
+![Instagram 18](https://img.shields.io/badge/Instagram-18-C13584)
 ![Web 4](https://img.shields.io/badge/Web-4-4B5563)
 ![LinkedIn 1](https://img.shields.io/badge/LinkedIn-1-0A66C2)
 
@@ -51,6 +51,21 @@ Award in the innovation clubs line of the Emprende UTEM 2022 contest. The photo 
   Interview as president of the UTEM Robotics Club about its history, its competitions and the skills gained there.<br>
   [Original](<https://fing.utem.cl/2023/08/17/sebastian-valderas-neculqueo-presidente-del-club-de-robotica-utem-existe-un-alto-interes-de-parte-de-la-comunidad-universitaria-por-lo-que-hacemos-en-el-cru/>) · [PDF](assets/2023/2023-08-utem-robotics-club-president/document.pdf)
 
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[¡El Club de Robótica UTEM ha concluido con éxito su participación en el programa #ImpulsoUTEM!](<https://www.instagram.com/p/CvxmWM-rCIq/>)**<br>
+  Innova UTEM · Community · 2023-08-10<br>
+  The club finished the ImpulsoUTEM program with its project to recycle failed 3D prints into filament.<br>
+  [Original](<https://www.instagram.com/p/CvxmWM-rCIq/>) · [Screenshot](assets/2023/2023-08-innova-utem-instagram-impulso-club/screenshot-1.jpg)
+
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[¡Felicitaciones emprendedores de la Generación ImpulsoUTEM 2023!](<https://www.instagram.com/p/CvIPbA-L11Y/>)**<br>
+  Innova UTEM · Community · 2023-07-25<br>
+  Closing of the ImpulsoUTEM 2022-2023 program for student projects, in which the club took part.<br>
+  [Original](<https://www.instagram.com/p/CvIPbA-L11Y/>) · [Screenshot](assets/2023/2023-07-innova-utem-instagram-impulso-2023/screenshot-1.jpg)
+
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[Resumen de la segunda fecha realizada en mirax](<https://www.instagram.com/p/CvINPF5LMdY/>)**<br>
+  Distrito Robot · Community · 2023-07-25<br>
+  Summary by the organizer of the second date of the robot battle league, where the club took first and third place.<br>
+  [Original](<https://www.instagram.com/p/CvINPF5LMdY/>) · [Screenshot](assets/2023/2023-07-distrito-robot-instagram-second-date/screenshot-1.jpg)
+
 - ![Web](https://img.shields.io/badge/Web-4B5563) **[Club de Robótica UTEM presente en lanzamiento del Beauchef Robotic Challenge 2023](<https://noticias.utem.cl/2023/06/21/club-de-robotica-utem-presente-en-lanzamiento-del-beauchef-robotic-challenge-2023/>)**<br>
   Noticias UTEM · Mention · 2023-06-21<br>
   Quoted on the club's upcoming competitions in an article about the launch of the Beauchef Robotic Challenge 2023.<br>
@@ -70,6 +85,11 @@ Award in the innovation clubs line of the Emprende UTEM 2022 contest. The photo 
   UTEM, Facultad de Ingeniería · Community · 2023-06-14<br>
   Faculty post about the club showing its robots at the launch of the fourth Beauchef Robotics Challenge.<br>
   [Original](<https://www.instagram.com/p/CtfGowaviqM/>) · [Screenshot](assets/2023/2023-06-utem-engineering-instagram-beauchef-launch/screenshot-1.jpg)
+
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[Lanzamiento BRC 2023](<https://www.instagram.com/reel/CtfP0elJtSF/>)**<br>
+  Beauchef Robotics Challenge · Community · 2023-06-14<br>
+  Video by the organizers of the launch of the Beauchef Robotics Challenge 2023, where the club showed its robots.<br>
+  [Original](<https://www.instagram.com/reel/CtfP0elJtSF/>) · [Screenshot](assets/2023/2023-06-brc-instagram-launch/screenshot-1.jpg)
 
 - ![Web](https://img.shields.io/badge/Web-4B5563) **[Destacada participación del Club de Robótica UTEM en segunda fecha de torneo especializado](<https://noticias.utem.cl/2023/05/11/destacada-participacion-del-club-de-robotica-utem-en-segunda-fecha-de-torneo-especializado/>)**<br>
   Noticias UTEM · Article · 2023-05-11<br>
@@ -96,6 +116,16 @@ Award in the innovation clubs line of the Emprende UTEM 2022 contest. The photo 
   Video by the club about its first and third place in the Liga de Batallas Robóticas.<br>
   [Original](<https://www.instagram.com/reel/CsCBjxOgYxm/>) · [Screenshot](assets/2023/2023-05-club-instagram-robot-battle-league/screenshot-1.jpg)
 
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[Fotografías de nuestra participación en la reciente Liga de Batallas Robóticas](<https://www.instagram.com/p/Cr9HBTCugcB/>)**<br>
+  Club de Robótica UTEM · Community · 2023-05-07<br>
+  Photos by the club of its participation in the Liga de Batallas Robóticas.<br>
+  [Original](<https://www.instagram.com/p/Cr9HBTCugcB/>) · [Screenshot](assets/2023/2023-05-club-instagram-battle-league-photos/screenshot-1.jpg)
+
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[¡El #Arduino Day estuvo increíble!](<https://www.instagram.com/p/CqTYkv4vXBp/>)**<br>
+  UTEM, Facultad de Ingeniería · Community · 2023-03-27<br>
+  Faculty post about the club at Arduino Day 2023, organized by FabLab U. de Chile.<br>
+  [Original](<https://www.instagram.com/p/CqTYkv4vXBp/>) · [Screenshot](assets/2023/2023-03-utem-engineering-instagram-arduino-day/screenshot-1.jpg)
+
 - ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[Preparando la #arduinoday @fablabudechile](<https://www.instagram.com/p/CqLMST6sxbc/>)**<br>
   Club de Robótica UTEM · Community · 2023-03-24<br>
   Post by the club about its preparation for Arduino Day at FabLab U. de Chile.<br>
@@ -108,10 +138,25 @@ Award in the innovation clubs line of the Emprende UTEM 2022 contest. The photo 
   Award in the innovation clubs line of the Emprende UTEM 2022 contest. The photo shows the filament recycling project, presented by Nicolás Alvarado and Sebastián Valderas.<br>
   [Original](<https://www.instagram.com/p/CmcZz_nvyC9/>) · [Screenshot](assets/2022/2022-12-club-instagram-emprende-utem-award/screenshot-1.jpg)
 
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[¡La #UTEM vive la tecnología!](<https://www.instagram.com/p/CmSI41suUZV/>)**<br>
+  UTEM · Community · 2022-12-17<br>
+  A UTEM team took part in the fourth ROBO-ONE Latin America, a competition of biped robots in the Mercado Central of Santiago.<br>
+  [Original](<https://www.instagram.com/p/CmSI41suUZV/>) · [Screenshot](assets/2022/2022-12-utem-instagram-robo-one/screenshot-1.jpg)
+
 - ![Web](https://img.shields.io/badge/Web-4B5563) **[Club de Robótica UTEM: Estudiantes cosechan grandes resultados en competencia tecnológica](<https://noticias.utem.cl/2022/11/18/club-de-robotica-utem-cosecha-grandes-resultados-en-festival-de-robotica/>)**<br>
   Noticias UTEM · Mention · 2022-11-18<br>
   Named as a member and quoted after the UTEM Robotics Club took third place in the All Chile Robot Contest.<br>
   [Original](<https://noticias.utem.cl/2022/11/18/club-de-robotica-utem-cosecha-grandes-resultados-en-festival-de-robotica/>) · [Web archive](<https://web.archive.org/web/20240221205941/https://noticias.utem.cl/2022/11/18/club-de-robotica-utem-cosecha-grandes-resultados-en-festival-de-robotica/>) · [PDF](assets/2022/2022-11-utem-all-chile-robot-contest/document.pdf)
+
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[#OrgulloUTEM: felicitamos al Club de Robótica UTEM por la obtención del 3° lugar en el All Chile Robot Contest](<https://www.instagram.com/p/Ck_sNQHOPSj/>)**<br>
+  UTEM · Community · 2022-11-15<br>
+  Third place of the club in the robotracer category with the robot Cristiancito.<br>
+  [Original](<https://www.instagram.com/p/Ck_sNQHOPSj/>) · [Screenshot](assets/2022/2022-11-utem-instagram-all-chile-robot-contest/screenshot-1.jpg)
+
+- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[¡Ha sido un día espectacular! Velocistas y Battlebots en la competencia BRC 2022](<https://www.instagram.com/reel/CkzPuHVj-hI/>)**<br>
+  Beauchef Robotics Challenge · Community · 2022-11-10<br>
+  Video by the organizers of the first day of the Beauchef Robotics Challenge 2022, with the club in it.<br>
+  [Original](<https://www.instagram.com/reel/CkzPuHVj-hI/>) · [Screenshot](assets/2022/2022-11-brc-instagram-competition/screenshot-1.jpg)
 
 ## About the UTEM Robotics Club
 
@@ -142,57 +187,12 @@ Award in the innovation clubs line of the Emprende UTEM 2022 contest. The photo 
   First and third place in BattleBots, and second in the open category.<br>
   [Original](<https://noticias.utem.cl/2023/11/23/club-de-robotica-utem-se-luce-en-el-beauchef-robotics-challenge/>) · [PDF](assets/2023/2023-11-utem-club-beauchef-robotics-challenge/document.pdf)
 
-- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[¡El Club de Robótica UTEM ha concluido con éxito su participación en el programa #ImpulsoUTEM!](<https://www.instagram.com/p/CvxmWM-rCIq/>)**<br>
-  Innova UTEM · Community · 2023-08-10<br>
-  The club finished the ImpulsoUTEM program with its project to recycle failed 3D prints into filament.<br>
-  [Original](<https://www.instagram.com/p/CvxmWM-rCIq/>) · [Screenshot](assets/2023/2023-08-innova-utem-instagram-impulso-club/screenshot-1.jpg)
-
-- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[¡Felicitaciones emprendedores de la Generación ImpulsoUTEM 2023!](<https://www.instagram.com/p/CvIPbA-L11Y/>)**<br>
-  Innova UTEM · Community · 2023-07-25<br>
-  Closing of the ImpulsoUTEM 2022-2023 program for student projects, in which the club took part.<br>
-  [Original](<https://www.instagram.com/p/CvIPbA-L11Y/>) · [Screenshot](assets/2023/2023-07-innova-utem-instagram-impulso-2023/screenshot-1.jpg)
-
-- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[Resumen de la segunda fecha realizada en mirax](<https://www.instagram.com/p/CvINPF5LMdY/>)**<br>
-  Distrito Robot · Community · 2023-07-25<br>
-  Summary by the organizer of the second date of the robot battle league, where the club took first and third place.<br>
-  [Original](<https://www.instagram.com/p/CvINPF5LMdY/>) · [Screenshot](assets/2023/2023-07-distrito-robot-instagram-second-date/screenshot-1.jpg)
-
-- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[Lanzamiento BRC 2023](<https://www.instagram.com/reel/CtfP0elJtSF/>)**<br>
-  Beauchef Robotics Challenge · Community · 2023-06-14<br>
-  Video by the organizers of the launch of the Beauchef Robotics Challenge 2023, where the club showed its robots.<br>
-  [Original](<https://www.instagram.com/reel/CtfP0elJtSF/>) · [Screenshot](assets/2023/2023-06-brc-instagram-launch/screenshot-1.jpg)
-
-- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[Fotografías de nuestra participación en la reciente Liga de Batallas Robóticas](<https://www.instagram.com/p/Cr9HBTCugcB/>)**<br>
-  Club de Robótica UTEM · Community · 2023-05-07<br>
-  Photos by the club of its participation in the Liga de Batallas Robóticas.<br>
-  [Original](<https://www.instagram.com/p/Cr9HBTCugcB/>) · [Screenshot](assets/2023/2023-05-club-instagram-battle-league-photos/screenshot-1.jpg)
-
-- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[¡El #Arduino Day estuvo increíble!](<https://www.instagram.com/p/CqTYkv4vXBp/>)**<br>
-  UTEM, Facultad de Ingeniería · Community · 2023-03-27<br>
-  Faculty post about the club at Arduino Day 2023, organized by FabLab U. de Chile.<br>
-  [Original](<https://www.instagram.com/p/CqTYkv4vXBp/>) · [Screenshot](assets/2023/2023-03-utem-engineering-instagram-arduino-day/screenshot-1.jpg)
-
 ### 2022
-
-- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[¡La #UTEM vive la tecnología!](<https://www.instagram.com/p/CmSI41suUZV/>)**<br>
-  UTEM · Community · 2022-12-17<br>
-  A UTEM team took part in the fourth ROBO-ONE Latin America, a competition of biped robots in the Mercado Central of Santiago.<br>
-  [Original](<https://www.instagram.com/p/CmSI41suUZV/>) · [Screenshot](assets/2022/2022-12-utem-instagram-robo-one/screenshot-1.jpg)
 
 - ![Web](https://img.shields.io/badge/Web-4B5563) **[Segunda versión de Premios Emprende UTEM destaca los mejores proyectos estudiantiles](<https://noticias.utem.cl/2022/12/16/segunda-version-de-premios-emprende-utem-destaca-los-mejores-proyectos-estudiantiles/>)**<br>
   Noticias UTEM · Award · 2022-12-16<br>
   Lists the UTEM Robotics Club among the winners of the innovation clubs line, with a prize of 700,000 Chilean pesos.<br>
   [Original](<https://noticias.utem.cl/2022/12/16/segunda-version-de-premios-emprende-utem-destaca-los-mejores-proyectos-estudiantiles/>) · [Web archive](<https://web.archive.org/web/20250914061624/https://noticias.utem.cl/2022/12/16/segunda-version-de-premios-emprende-utem-destaca-los-mejores-proyectos-estudiantiles/>) · [PDF](assets/2022/2022-12-utem-emprende-awards/document.pdf)
-
-- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[#OrgulloUTEM: felicitamos al Club de Robótica UTEM por la obtención del 3° lugar en el All Chile Robot Contest](<https://www.instagram.com/p/Ck_sNQHOPSj/>)**<br>
-  UTEM · Community · 2022-11-15<br>
-  Third place of the club in the robotracer category with the robot Cristiancito.<br>
-  [Original](<https://www.instagram.com/p/Ck_sNQHOPSj/>) · [Screenshot](assets/2022/2022-11-utem-instagram-all-chile-robot-contest/screenshot-1.jpg)
-
-- ![Instagram](https://img.shields.io/badge/Instagram-C13584) **[¡Ha sido un día espectacular! Velocistas y Battlebots en la competencia BRC 2022](<https://www.instagram.com/reel/CkzPuHVj-hI/>)**<br>
-  Beauchef Robotics Challenge · Community · 2022-11-10<br>
-  Video by the organizers of the first day of the Beauchef Robotics Challenge 2022, with the club in it.<br>
-  [Original](<https://www.instagram.com/reel/CkzPuHVj-hI/>) · [Screenshot](assets/2022/2022-11-brc-instagram-competition/screenshot-1.jpg)
 
 </details>
 
