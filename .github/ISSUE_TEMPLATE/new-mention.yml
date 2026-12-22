@@ -1,0 +1,70 @@
+name: New mention
+description: Save a publication to add later with one command.
+title: "mention: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only the link is required. Then run `python scripts/add_mention.py --from-issue NUMBER` and complete the rest.
+        This repository is public. Do not attach anything private.
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title
+  - type: input
+    id: publisher
+    attributes:
+      label: Publisher
+      description: Person, company or outlet that published it.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [linkedin, instagram, web, youtube, podcast, press, x, other]
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [mention, interview, article, award, talk, feature, community]
+  - type: input
+    id: date
+    attributes:
+      label: Date
+      placeholder: YYYY-MM-DD
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Why it matters, in one or two sentences.
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: es
+  - type: dropdown
+    id: featured
+    attributes:
+      label: Highlight
+      options: ["no", "yes"]
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: Separated by commas.
+  - type: input
+    id: archive_url
+    attributes:
+      label: Archived copy
+      description: Link from web.archive.org or archive.today.
+  - type: textarea
+    id: files
+    attributes:
+      label: Screenshots
+      description: Attach the images here so they are not lost. Download them before you run the command.

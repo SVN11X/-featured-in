@@ -1,0 +1,32 @@
+# Identity of this repository for the standard.
+# After editing, run: python .standards/scripts/standard.py agents .
+standard: SVN11X/standards@v1
+owner: SVN11X
+name: featured-in
+profile: software
+setup: done
+license: MIT
+content_language: en
+github:
+  description: Archive of third-party publications that mention, interview or feature Sebastián Valderas, kept as validated
+    data with local backups.
+  homepage: ''
+  topics:
+  - software
+options:
+  kind: cli
+  architecture: simple
+  layout: single
+  language: python
+parts: {}
+part_options: {}
+extra_folders:
+  data: Source of truth, one JSON file per mention, plus the compiled mentions.json that other repositories read.
+  schemas: JSON Schema that every mention must pass.
+  assets: Local backups of each publication (screenshots, PDF and thumbnail), so a dead link does not lose the content.
+  templates: Jinja2 template and labels that render README.md.
+skills:
+- repo-improve
+- code-review
+- tool-radar
+- antislop-code

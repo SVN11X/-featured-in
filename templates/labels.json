@@ -1,0 +1,56 @@
+{
+  "en": {
+    "title": "Featured in",
+    "intro": "Publications by third parties that mention, interview or feature {name}. Each entry links to the original and, when there is one, to a backup.",
+    "appearances": ["appearance", "appearances"],
+    "platforms": ["platform", "platforms"],
+    "highlights": "Highlights",
+    "all": "All appearances",
+    "empty": "No publications yet.",
+    "original": "Original",
+    "archive": "Web archive",
+    "screenshot": "Screenshot",
+    "pdf": "PDF",
+    "about": "About this repository",
+    "generated": "This page is generated from [`data/mentions/`](data/mentions/). Do not edit it by hand.",
+    "reuse": "To reuse the data, read [`data/mentions.json`](data/mentions.json), validated with [this schema](schemas/mention.schema.json).",
+    "contribute": "To add a publication, read [CONTRIBUTING.md](CONTRIBUTING.md).",
+    "rights": "The code uses the [MIT license](LICENSE). The backups in `assets/` belong to their publishers and are not covered by it.",
+    "categories": {
+      "mention": "Mention",
+      "interview": "Interview",
+      "article": "Article",
+      "award": "Award",
+      "talk": "Talk",
+      "feature": "Feature",
+      "community": "Community"
+    }
+  },
+  "es": {
+    "title": "Apariciones",
+    "intro": "Publicaciones de terceros que mencionan, entrevistan o destacan a {name}. Cada entrada enlaza al original y, cuando existe, a un respaldo.",
+    "appearances": ["aparición", "apariciones"],
+    "platforms": ["plataforma", "plataformas"],
+    "highlights": "Destacados",
+    "all": "Todas las apariciones",
+    "empty": "Todavía no hay publicaciones.",
+    "original": "Original",
+    "archive": "Archivo web",
+    "screenshot": "Captura",
+    "pdf": "PDF",
+    "about": "Sobre este repositorio",
+    "generated": "Esta página se genera desde [`data/mentions/`](data/mentions/). No se edita a mano.",
+    "reuse": "Para reutilizar los datos, lee [`data/mentions.json`](data/mentions.json), validado con [este esquema](schemas/mention.schema.json).",
+    "contribute": "Para agregar una publicación, lee [CONTRIBUTING.md](CONTRIBUTING.md).",
+    "rights": "El código usa la [licencia MIT](LICENSE). Los respaldos en `assets/` pertenecen a quienes los publicaron y no están cubiertos por ella.",
+    "categories": {
+      "mention": "Mención",
+      "interview": "Entrevista",
+      "article": "Artículo",
+      "award": "Premio",
+      "talk": "Charla",
+      "feature": "Reportaje",
+      "community": "Comunidad"
+    }
+  }
+}

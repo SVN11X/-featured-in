@@ -1,0 +1,20 @@
+[project]
+name = "featured-in"
+version = "0.1.0"
+description = "Archive of third-party publications that feature the owner"
+requires-python = ">=3.11"
+dependencies = ["jinja2>=3.1", "jsonschema>=4.23"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["scripts"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/SVN11X/featured-in/blob/main/schemas/mention.schema.json",
+  "title": "Mention",
+  "description": "One third-party publication that mentions, interviews or features the owner.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "publisher", "platform", "category", "date", "url", "summary", "language", "featured", "tags", "assets"],
+  "properties": {
+    "id": {
+      "description": "Unique slug that starts with the year and month of the date, for example 2026-11-my-talk.",
+      "type": "string",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])(-[a-z0-9]+)+$",
+      "maxLength": 80
+    },
+    "title": { "$ref": "#/$defs/line", "maxLength": 200 },
+    "publisher": { "$ref": "#/$defs/line", "maxLength": 120 },
+    "platform": { "enum": ["linkedin", "instagram", "web", "youtube", "podcast", "press", "x", "other"] },
+    "category": { "enum": ["mention", "interview", "article", "award", "talk", "feature", "community"] },
+    "date": {
+      "description": "Publication date, YYYY-MM-DD.",
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "url": { "$ref": "#/$defs/link", "description": "Original link, starting with http:// or https://." },
+    "archive_url": { "$ref": "#/$defs/link", "description": "Link to a copy in the Wayback Machine or archive.today, starting with https://." },
+    "summary": {
+      "$ref": "#/$defs/line",
+      "description": "Why it matters, in one or two sentences.",
+      "maxLength": 300
+    },
+    "language": {
+      "description": "ISO 639-1 code, for example es.",
+      "type": "string",
+      "pattern": "^[a-z]{2}$"
+    },
+    "featured": { "type": "boolean" },
+    "tags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9áéíóúüñ]+(-[a-z0-9áéíóúüñ]+)*$" }
+    },
+    "assets": {
+      "description": "Local backups, as paths relative to the repository root.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "thumbnail": { "$ref": "#/$defs/image" },
+        "screenshots": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/image" }
+        },
+        "pdf": {
+          "type": "string",
+          "pattern": "^assets/[0-9]{4}/[a-z0-9-]+/[a-z0-9][a-z0-9-]*\\.pdf$"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "line": {
+      "description": "Text on a single line, with no spaces at the ends.",
+      "type": "string",
+      "pattern": "^\\S([^\\r\\n]*\\S)?$"
+    },
+    "link": {
+      "description": "Web address in plain ASCII, as the browser copies it.",
+      "type": "string",
+      "pattern": "^https?://[!#-;=?-~]+$"
+    },
+    "image": {
+      "type": "string",
+      "pattern": "^assets/[0-9]{4}/[a-z0-9-]+/[a-z0-9][a-z0-9-]*\\.(png|jpg|jpeg|webp|gif)$"
+    }
+  }
+}
